@@ -1,10 +1,66 @@
 # 汉化工作台 · Localization Workbench
 
-**0.3.0.1 测试版 · Windows x64**　[中文教程](#中文教程) · [English guide](#english-guide) · [Releases](https://github.com/1666059026/Localization-Workbench/releases)
+**0.3.0.1 Beta · Windows x64**　[下载程序 · Download ZIP](https://github.com/1666059026/Localization-Workbench/releases/download/v0.3.0.1-beta/Localization-Workbench-0.3.0.1-beta-win64.zip) · [发布说明 · Release notes](https://github.com/1666059026/Localization-Workbench/releases/tag/v0.3.0.1-beta)
 
-汉化工作台把游戏文本提取、翻译、校对和试玩放在一个项目里。可用功能随引擎和游戏资源格式而异，支持 RPG Maker MV / MZ、Unity、Ren’Py 和 Flash。
+[中文教程](#中文教程) · [English guide](#english-guide) · [引擎支持 · Engines](#引擎支持--engine-support) · [反馈 · Issues](https://github.com/1666059026/Localization-Workbench/issues/new?template=bug.md) · [赞助与定制 · Support](https://1666059026.github.io/Localization-Workbench/)
 
-Localization Workbench brings extraction, translation, review and playtesting into one project. Available tools depend on the engine and resource format. The workbench supports RPG Maker MV / MZ, Unity, Ren’Py and Flash.
+在游戏里找到一句对白，回到编辑器修改，再到原场景核对效果。  
+Find a line in the game, edit it in the workbench and check the result in context.
+
+## 实时汉化 · Live translation
+
+连接 RPG Maker MZ 试玩会话后，工作台可以跟随当前对白定位。修改译文并选择 **确认并保存**，支持安全重绘的对白、角色名和选项会在游戏中更新。遇到带副作用的指令或分页变化，请按游戏回执在下次显示时核对。
+
+In a connected RPG Maker MZ playtest, follow the line on screen, edit it and choose **Confirm and save**. Standard dialogue, speaker names and choices can update in place. If a script or layout change makes a redraw unsafe, check the game response and revisit the line.
+
+![MZ 实时汉化流程示意 · Illustrated MZ editing workflow](media/mz-live.gif)
+
+*流程示意，使用自编对白与绘制的游戏场景。下方截图来自测试版前端的样例预览。*  
+*The animation illustrates the workflow with original dialogue and artwork. Screenshots below show sample data rendered by the beta UI.*
+
+## 功能一览 · Highlights
+
+| 功能 / Feature | 用法 | What you can do |
+| --- | --- | --- |
+| 智能文本归并 · Shared lines | 在 MZ 查看同句用到的所有位置，预览同步范围，保留语境不同的译法。 | Review matching locations before applying one translation. Keep context-specific variants. |
+| 多语言对照 · Parallel text | 在适配的 Unity 原生表里，按键或任意语言检索，同屏核对四语原文。 | Search supported Unity tables by key or text and compare four original versions side by side. |
+| 汉化资产中心 · Asset Center | 审核双语候选，跨项目查找术语和已确认的翻译记忆。 | Review bilingual candidates and reuse terms and approved translations across projects. |
+| 质量校对 · Quality review | 在 MZ 按术语、控制符、疑似漏译或格式异常定位到条目，人工裁定。 | Jump to flagged MZ entries and review terminology, control codes, possible omissions and formatting. |
+| 图片汉化 · Image localization | 在兼容的 MV / MZ 项目中预览标准加密图片、用本地 OCR 提取文字、预览和替换译图。 | Preview supported encrypted images, run local OCR and replace localized images in MV / MZ. |
+| 自定义翻译 API · Translation services | 在全局设置添加 OpenAI 兼容、Gemini、DeepL 或微软 Translator 接口。 | Configure your preferred endpoint and service. You can also edit manually. |
+
+## 项目中心 · Projects
+
+![项目中心与五类示例项目 · Projects with five sample titles](media/home.png)
+
+## 四语对照 · Parallel text
+
+`Harbor.001` 对应同一句话的英语、日语、简体中文和繁体中文。原生表只读，提交双语候选后仍需人工审核。  
+`Harbor.001` links the English, Japanese, Simplified Chinese and Traditional Chinese versions of one line. The originals are read-only. Imported pairs still require review.
+
+![同一原生键的四语原文 · Four languages under one key](media/languages.png)
+
+## 引擎支持 · Engine support
+
+| 引擎 / Engine | 0.3.0.1 测试版 | Scope and limits |
+| --- | --- | --- |
+| RPG Maker MZ | 事件文本、同源归并、质量校对、实时定位与安全刷新、图片 OCR 与替换 | Live editing requires a connected playtest. Custom windows and script commands may defer updates. |
+| RPG Maker MV | 文本提取、同原文整理、显示文本补丁、图片预览与本地 OCR | Extract and review text, manage display patches and edit supported images. Rebuild or restart when prompted. |
+| Unity | 兼容项目可采集运行时文本。原生四语表适配《Azur Ring》，Mono 项目另有贴图区域编辑入口。 | Runtime capture depends on the game. The four-language reader targets Azur Ring. Texture region editing is for Mono projects. |
+| Ren’Py | 通过兼容 SDK 提取、编辑 TL 译文并构建 | Extract and edit TL translations with a compatible SDK. Script and SDK versions matter. |
+| Flash / SWF | 支持的 ABC 文本编辑与 SWF 重建，部分项目支持图片汉化 | Edit supported ABC text and rebuild with Java. Image tools require a compatible project. |
+
+本地 OCR 依赖 Windows 对应语言包。各项目可用入口取决于引擎、插件与资源格式。  
+Local OCR requires the corresponding Windows language pack. The available tools depend on the engine, plugins and file formats.
+
+## 反馈与支持 · Feedback and support
+
+- [反馈 BUG · Report a bug](https://github.com/1666059026/Localization-Workbench/issues/new?template=bug.md) — 请写明版本、引擎、复现步骤、预期和实际结果。Include versions, reproduction steps, expected and actual results.
+- [定制需求 · Request a customization](https://github.com/1666059026/Localization-Workbench/issues/new?template=custom.md) — 给出可公开的示例和验收条件。Include a shareable example and acceptance criteria.
+- [赞助与支持](https://1666059026.github.io/Localization-Workbench/#zh) · [Support the project](https://1666059026.github.io/Localization-Workbench/#en) — 目前可通过 Star 和反馈支持项目。Payments are pending setup.
+
+Issues 公开可见。提交前请遮盖账号、密钥、本机路径和私人译文。  
+Issues are public. Redact account details, keys, local paths and private translations.
 
 ## 中文教程
 

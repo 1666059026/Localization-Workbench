@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>支持汉化工作台 · Support Localization Workbench</title>
+  <style>
+    * { box-sizing: border-box }
+    body { margin: 0; background: #f7f7f2; color: #132e46; font: 16px/1.7 Inter, "Segoe UI", "Microsoft YaHei", sans-serif }
+    main, nav, footer { width: min(1060px, 90%); margin: auto }
+    nav, footer, .links { display: flex; align-items: center; flex-wrap: wrap; gap: 16px }
+    nav, footer { justify-content: space-between; padding: 24px 0 }
+    nav a, .links a { font-weight: 650; text-decoration: none }
+    a { color: #164f78; text-underline-offset: 4px }
+    a:hover { text-decoration: underline }
+    button { cursor: pointer; color: inherit; border: 1px solid #aac0ce; border-radius: 6px; background: transparent; padding: 6px 14px; font: inherit }
+    header { background: #142e46; color: #fcfaf4; display: grid; grid-template-columns: 1fr 1fr; align-items: center; overflow: hidden; border-radius: 16px }
+    header div { padding: clamp(24px, 4vw, 52px) }
+    h1 { font-size: clamp(32px,4vw,50px); line-height: 1.18; margin: 0 0 18px; letter-spacing: -.02em }
+    header p { color: #dae9f8; margin: 0 }
+    img { width: 100%; height: 100%; object-fit: cover; image-rendering: pixelated }
+    section { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; padding: 40px 0 }
+    article { display: flex; flex-direction: column; align-items: flex-start }
+    h2 { margin: 0; font-size: 25px }
+    article p { margin: 10px 0 22px; color: #415467 }
+    .links { margin-top: auto }
+    .cta { color: white; background: #185892; padding: 10px 17px; border-radius: 7px }
+    footer { border-top: 1px solid #ccd6d9; font-size: 14px; color: #485b6e }
+    html[lang="zh-CN"] [lang="en"], html[lang="en"] [lang="zh-CN"] { display: none }
+    @media (max-width: 740px) {
+      header, section { grid-template-columns: 1fr }
+      img { height: auto }
+      nav, footer { gap: 9px; font-size: 14px }
+      section { gap: 30px; padding: 24px 0 }
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="https://github.com/1666059026/Localization-Workbench">汉化工作台 · Localization Workbench</a>
+    <button id="language" type="button">English</button>
+  </nav>
+  <main>
+    <header>
+      <div>
+        <h1 lang="zh-CN">支持汉化工作台</h1>
+        <h1 lang="en">Support Localization Workbench</h1>
+        <p lang="zh-CN">遇到了难翻的文本、特殊的资源格式，或是想省下一段重复操作？把你的使用场景告诉我们。</p>
+        <p lang="en">A tricky line of dialogue, an unusual file format or a repetitive task? Tell us where you need a hand.</p>
+      </div>
+      <img src="harbor.png" width="584" height="340" alt="">
+    </header>
+    <section>
+      <article>
+        <h2 lang="zh-CN">赞助与支持</h2><h2 lang="en">Sponsorship</h2>
+        <p id="pending"><span lang="zh-CN">收款通道筹备中。现在可以在 GitHub 上为项目点亮 Star，或提交一份可复现的错误报告。</span><span lang="en">Sponsorship payments are coming later. For now, star the repository on GitHub or share a reproducible bug report.</span></p>
+        <div class="links">
+          <a class="cta" id="sponsor" hidden><span lang="zh-CN">赞助项目</span><span lang="en">Sponsor the project</span></a>
+          <a class="cta" id="star" href="https://github.com/1666059026/Localization-Workbench">GitHub Star ↗</a>
+          <a href="https://github.com/1666059026/Localization-Workbench/issues/new?template=bug.md"><span lang="zh-CN">反馈问题</span><span lang="en">Report a bug</span></a>
+        </div>
+      </article>
+      <article>
+        <h2 lang="zh-CN">提出定制需求</h2><h2 lang="en">Request a customization</h2>
+        <p lang="zh-CN">在公开的 GitHub Issue 中写明引擎版本、当前操作和希望得到的结果。请用脱敏示例，省去私人联系方式和支付信息。</p>
+        <p lang="en">Open a public GitHub issue with the engine version, current steps and expected result. Use a redacted example and omit private contact and payment details.</p>
+        <div class="links"><a class="cta" href="https://github.com/1666059026/Localization-Workbench/issues/new?template=custom.md"><span lang="zh-CN">提交定制需求 ↗</span><span lang="en">Submit a request ↗</span></a></div>
+      </article>
+    </section>
+  </main>
+  <footer>
+    <a href="https://github.com/1666059026/Localization-Workbench/releases">Windows x64 · Releases</a>
+    <a href="https://github.com/1666059026/Localization-Workbench#中文教程">中文教程</a>
+    <a href="https://github.com/1666059026/Localization-Workbench#english-guide">English guide</a>
+  </footer>
+  <script>
+    const sponsorshipUrl = "";
+    if (sponsorshipUrl.startsWith("https://")) {
+      const sponsor = document.getElementById("sponsor");
+      sponsor.href = sponsorshipUrl;
+      sponsor.hidden = false;
+      document.getElementById("pending").hidden = true;
+      document.getElementById("star").classList.remove("cta");
+    }
+    const languageButton = document.getElementById("language");
+    function setLanguage(english) {
+      document.documentElement.lang = english ? "en" : "zh-CN";
+      languageButton.textContent = english ? "简体中文" : "English";
+    }
+    setLanguage(location.hash === "#en" || (!location.hash && !navigator.language.startsWith("zh")));
+    languageButton.onclick = () => {
+      const english = document.documentElement.lang !== "en";
+      setLanguage(english);
+      history.replaceState(null, "", english ? "#en" : "#zh");
+    };
+  </script>
+</body>
+</html>
