@@ -1,0 +1,89 @@
+# 汉化工作台 · Localization Workbench
+
+**0.3.0.1 测试版 · Windows x64**　[中文教程](#中文教程) · [English guide](#english-guide) · [Releases](https://github.com/1666059026/Localization-Workbench/releases)
+
+汉化工作台把游戏文本提取、翻译、校对和试玩放在一个项目里。可用功能随引擎和游戏资源格式而异，支持 RPG Maker MV / MZ、Unity、Ren’Py 和 Flash。
+
+Localization Workbench brings extraction, translation, review and playtesting into one project. Available tools depend on the engine and resource format. The workbench supports RPG Maker MV / MZ, Unity, Ren’Py and Flash.
+
+## 中文教程
+
+### 下载和启动
+
+1. 打开 [0.3.0.1 测试版](https://github.com/1666059026/Localization-Workbench/releases/tag/v0.3.0.1-beta)，展开 **Assets**，下载 `Localization-Workbench-0.3.0.1-beta-win64.zip`（约 613.4 MiB）。请选文件名含 `win64` 的程序包。GitHub 自动生成的 Source code 压缩包只包含仓库文件。
+2. 在 Windows x64 上把整个 ZIP 解压到可写的新目录，例如 `D:\Workbench`。保留目录结构，双击 `启动.cmd`。也可以直接运行 `前端\bin\汉化工作台.exe`。
+3. 首次启动显示简体中文。在右上角或 **全局设置 → 界面语言** 选择 English，重启后仍使用上次选择。界面语言与游戏译文的目标语言分开设置。
+
+主窗口需要 Microsoft Edge WebView2 Runtime。重建 Flash 游戏还需要 Java。首次打开时项目列表和翻译服务配置均为空。
+
+### 从一条对白开始
+
+1. 在 **项目中心** 拖入游戏 EXE、SWF 或游戏文件夹。核对识别出的游戏与引擎，进入项目。下次从 **最近项目** 继续。
+2. 在项目内选择 **提取与导入** 或当前引擎的提取入口。等待提取完成，查看条目数量。已有条目可以直接打开 **翻译编辑**。
+3. 搜索一条能在游戏中找到的短句，核对来源、说话人和位置。在译文框输入译文。保留变量、格式标签和必要的换行。
+4. 点击 **保存**。在 MZ 中使用 **确认并保存**，也可按 Enter 确认并进入下一条。如果出现同原文同步预览，先核对受影响的位置。称呼或语境不同的对白应分别处理。
+5. 重新搜索该条，确认能读回刚保存的译文。项目提供 **质量校对** 时，先检查控制符和漏译提示，再用 **试玩** 验证这句对白的变量、换行和实际显示效果。
+
+例如，MZ 原文 `Gold: \V[1]` 可以译为 `金币：\V[1]`。保留整个 `\V[1]`，游戏才会按当前变量值显示金币数量。若连接状态提示延迟生效，请再次触发对白检查。
+
+### 可选的批量翻译
+
+在 **全局设置 → 添加接口** 选择服务协议，按服务商要求填写接口地址、模型和密钥，保存设置。回到项目，核对源语言与目标语言，先选少量未翻译条目试译。检查结果后再扩大范围。远程服务会收到所选文本，费用按服务商规则计算。手动编辑可以跳过服务配置。
+
+### 备份和排查
+
+| 遇到的情况 | 操作 |
+| --- | --- |
+| 准备升级或批量修改 | 用项目内的备份功能生成备份，记下保存位置。升级时解压到新目录，保留旧目录和备份。 |
+| 需要恢复 Unity 项目 | 在项目中心选择 **恢复 Unity 项目…**，选择工作台生成的项目备份，按提示校验。恢复后打开项目并抽查一条已保存译文。 |
+| 启动后窗口空白 | 确认完整解压，检查 WebView2 Runtime 是否可用，再直接运行上面的 EXE。 |
+| 提取结果为空 | 复核游戏根目录、引擎类型和提取日志。Unity 游戏也可能在运行时生成文字。 |
+| 保存后游戏仍显示旧文本 | 检查是否启动了正确的试玩副本，核对具体来源位置和游戏回执。需要构建的引擎请更新试玩副本后重试。 |
+
+## English guide
+
+### Download and launch
+
+1. Open the [0.3.0.1 beta release](https://github.com/1666059026/Localization-Workbench/releases/tag/v0.3.0.1-beta). Under **Assets**, download `Localization-Workbench-0.3.0.1-beta-win64.zip` (about 613.4 MiB). The automatic Source code archives contain only the repository files.
+2. Extract the entire ZIP to a new writable folder such as `D:\Workbench` on Windows x64. Keep the folder structure intact. Double-click `启动.cmd` or run `前端\bin\汉化工作台.exe`.
+3. The first launch uses Simplified Chinese. Choose **English** at the top right or under **全局设置 → 界面语言** (Settings → Interface language). Your choice persists across restarts. Set the target language for translations separately in the project.
+
+The main window requires Microsoft Edge WebView2 Runtime. Flash rebuilds also require Java. A fresh installation starts with an empty project list and no translation services configured.
+
+### Translate your first line
+
+1. Drop the game EXE, SWF or folder onto **Projects**. Check the detected title and engine, then open the project. Use the recent projects list to resume later.
+2. Open **Extract & Import** or the extraction tool for your engine. Wait for the job to finish and check the entry count. If entries already exist, go straight to **Editor**.
+3. Search for a short line you can find in the game. Check its speaker and source location. Enter your translation, preserving variables, formatting tags and required line breaks.
+4. Click **Save**. For MZ, choose **Confirm and save** or press Enter to confirm and advance. If a preview offers to sync matching lines, review the affected locations. Keep separate translations where the speaker or context changes the meaning.
+5. Find the entry again and verify the saved translation. If **Quality Review** is available, check control codes and untranslated text. Start a **Playtest** and check the line in context, including variable values and line breaks.
+
+For example, translate the MZ line `Gold: \V[1]` as `金币：\V[1]`. Keep the entire `\V[1]` token so the game can display the current amount. If the game reports a deferred update, trigger the dialogue again.
+
+### Optional batch translation
+
+Open **Settings → Add service**. Choose the protocol and enter the endpoint, model and key required by your provider. Save settings. In the project, verify the language pair and try a few untranslated entries before processing a larger batch. Remote services receive the selected text and may charge for usage. Manual editing works without a provider.
+
+### Backups and troubleshooting
+
+| Situation | What to do |
+| --- | --- |
+| Updating or making bulk edits | Use the project backup action and note the output location. Extract updates to a fresh folder and keep your previous installation and backup. |
+| Restoring a Unity project | Under **Projects**, choose **Restore Unity project…** and select a workbench project backup. Follow the verification prompts, reopen the project and check a saved line. |
+| Blank window | Check that all files were extracted and WebView2 Runtime is available. Try the EXE directly. |
+| No entries after extraction | Check the game root, detected engine and extraction log. Some Unity text is generated at runtime. |
+| Old text during playtesting | Check the playtest copy, source location and game response. For engines that require a build, update the playtest copy and try again. |
+
+## 文件校验 · File verification
+
+在 ZIP 所在目录打开 PowerShell，运行以下命令，将结果与发布页的 `.sha256` 文件比对。  
+Open PowerShell in the download folder, run the command below and compare the hash with the release’s `.sha256` file.
+
+```powershell
+Get-FileHash -Algorithm SHA256 .\Localization-Workbench-0.3.0.1-beta-win64.zip
+```
+
+**SHA-256**　`3aaa4d6bc88d29b99bea323caca75359b394bfdcc5c8041935f99fe2170c233f`
+
+部分引擎日志和诊断信息保留原文。第三方许可见包内 `ThirdPartyNotices`、`字体` 和 `工具`。  
+Some engine logs and diagnostics retain their original language. Third-party notices are included under `ThirdPartyNotices`, `字体` and `工具`.
