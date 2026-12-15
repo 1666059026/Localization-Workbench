@@ -53,10 +53,11 @@
     <section>
       <article>
         <h2 lang="zh-CN">赞助与支持</h2><h2 lang="en">Sponsorship</h2>
-        <p id="pending"><span lang="zh-CN">收款通道筹备中。现在可以在 GitHub 上为项目点亮 Star，或提交一份可复现的错误报告。</span><span lang="en">Sponsorship payments are coming later. For now, star the repository on GitHub or share a reproducible bug report.</span></p>
+        <p lang="zh-CN">汉化工作台可免费下载。如果它帮你省下了校对或测试的时间，欢迎通过 Ko-fi 自愿赞助，支持日常维护和更多游戏引擎的适配。</p>
+        <p lang="en">Localization Workbench is free to download. If it saves you time reviewing translations or testing games, an optional tip on Ko-fi helps fund maintenance and support for more game engines.</p>
         <div class="links">
-          <a class="cta" id="sponsor" hidden><span lang="zh-CN">赞助项目</span><span lang="en">Sponsor the project</span></a>
-          <a class="cta" id="star" href="https://github.com/1666059026/Localization-Workbench">GitHub Star ↗</a>
+          <a class="cta" id="sponsor" href="https://ko-fi.com/localization"><span lang="zh-CN">通过 Ko-fi 赞助 ↗</span><span lang="en">Support on Ko-fi ↗</span></a>
+          <a href="https://github.com/1666059026/Localization-Workbench">GitHub Star ↗</a>
           <a href="https://github.com/1666059026/Localization-Workbench/issues/new?template=bug.md"><span lang="zh-CN">反馈问题</span><span lang="en">Report a bug</span></a>
         </div>
       </article>
@@ -74,14 +75,6 @@
     <a href="https://github.com/1666059026/Localization-Workbench#english-guide">English guide</a>
   </footer>
   <script>
-    const sponsorshipUrl = "";
-    if (sponsorshipUrl.startsWith("https://")) {
-      const sponsor = document.getElementById("sponsor");
-      sponsor.href = sponsorshipUrl;
-      sponsor.hidden = false;
-      document.getElementById("pending").hidden = true;
-      document.getElementById("star").classList.remove("cta");
-    }
     const languageButton = document.getElementById("language");
     function setLanguage(english) {
       document.documentElement.lang = english ? "en" : "zh-CN";

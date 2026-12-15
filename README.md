@@ -57,7 +57,7 @@ Local OCR requires the corresponding Windows language pack. The available tools 
 
 - [反馈 BUG · Report a bug](https://github.com/1666059026/Localization-Workbench/issues/new?template=bug.md) — 请写明版本、引擎、复现步骤、预期和实际结果。Include versions, reproduction steps, expected and actual results.
 - [定制需求 · Request a customization](https://github.com/1666059026/Localization-Workbench/issues/new?template=custom.md) — 给出可公开的示例和验收条件。Include a shareable example and acceptance criteria.
-- [赞助与支持](https://1666059026.github.io/Localization-Workbench/#zh) · [Support the project](https://1666059026.github.io/Localization-Workbench/#en) — 目前可通过 Star 和反馈支持项目。Payments are pending setup.
+- [通过 Ko-fi 赞助 · Support on Ko-fi](https://ko-fi.com/localization) — 工作台可免费下载，欢迎自愿赞助，支持维护和引擎适配。The workbench is free to download. Optional tips help fund maintenance and support for more game engines.
 
 Issues 公开可见。提交前请遮盖账号、密钥、本机路径和私人译文。  
 Issues are public. Redact account details, keys, local paths and private translations.
