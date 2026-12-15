@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/74180dde-8592-4a69-84c0-33a756c5face
+
 # 汉化工作台 · Localization Workbench
 
 **0.3.0.1 Beta · Windows x64**　[下载程序 · Download ZIP](https://github.com/1666059026/Localization-Workbench/releases/download/v0.3.0.1-beta/Localization-Workbench-0.3.0.1-beta-win64.zip) · [发布说明 · Release notes](https://github.com/1666059026/Localization-Workbench/releases/tag/v0.3.0.1-beta)
@@ -6,6 +10,10 @@
 
 在游戏里找到一句对白，回到编辑器修改，再到原场景核对效果。  
 Find a line in the game, edit it in the workbench and check the result in context.
+
+https://github.com/user-attachments/assets/04d368fd-8d4e-4bb4-9d9d-4615b05a42a1
+
+
 
 ## 实时汉化 · Live translation
 
