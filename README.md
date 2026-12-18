@@ -4,7 +4,18 @@ https://github.com/user-attachments/assets/74180dde-8592-4a69-84c0-33a756c5face
 
 # 汉化工作台 · Localization Workbench
 
-**0.3.0.1 Beta · Windows x64**　[下载程序 · Download ZIP](https://github.com/1666059026/Localization-Workbench/releases/download/v0.3.0.1-beta/Localization-Workbench-0.3.0.1-beta-win64.zip) · [发布说明 · Release notes](https://github.com/1666059026/Localization-Workbench/releases/tag/v0.3.0.1-beta)
+**0.4.0 Beta · Windows x64**　[下载 EXE · Self-extracting EXE](https://github.com/1666059026/Localization-Workbench/releases/download/v0.4.0-beta/Localization-Workbench-0.4.0-beta-win64.exe) · [便携 ZIP · Portable ZIP](https://github.com/1666059026/Localization-Workbench/releases/download/v0.4.0-beta/Localization-Workbench-0.4.0-beta-win64.zip) · [发布说明 · Release notes](https://github.com/1666059026/Localization-Workbench/releases/tag/v0.4.0-beta) · [校验文件 · SHA-256](https://github.com/1666059026/Localization-Workbench/releases/download/v0.4.0-beta/Localization-Workbench-0.4.0-beta-win64.sha256)
+
+### 0.4.0 更新摘要 / What's new
+
+- **新增**　拖入游戏并按适配能力启动或翻译，专业模式支持编辑后隔离试玩。新增本地包管理、前作术语复用和翻译费用预留。
+- **修复**　改进部分成功任务的恢复、语境去重、中文字体和多引擎显示，补齐三套 Ren’Py SDK。
+- **已知问题**　个别场景可能漏译或延迟刷新。部分游戏需重建或重启，Ren’Py 直接撤销限本次会话。独立干净 Windows 验收留到正式版。
+- **下一轮**　计划进行较大改动，目标是修复并回归验证全部已知 BUG。
+
+Player launch options, professional playtests, terminology reuse and API cost controls are available for supported games. This beta improves recovery and text rendering. Some changes require a restart. Major changes and fixes for all known bugs are planned for the next update.
+
+[完整中英文更新日志及已知问题 / Changelog and known issues](CHANGELOG.md) · [历史版 0.3.0.1 / Previous release](https://github.com/1666059026/Localization-Workbench/releases/tag/v0.3.0.1-beta)
 
 [中文教程](#中文教程) · [English guide](#english-guide) · [引擎支持 · Engines](#引擎支持--engine-support) · [反馈 · Issues](https://github.com/1666059026/Localization-Workbench/issues/new?template=bug.md) · [赞助与定制 · Support](https://1666059026.github.io/Localization-Workbench/)
 
@@ -50,7 +61,7 @@ In a connected RPG Maker MZ playtest, follow the line on screen, edit it and cho
 
 ## 引擎支持 · Engine support
 
-| 引擎 / Engine | 0.3.0.1 测试版 | Scope and limits |
+| 引擎 / Engine | 0.4.0 测试版 | Scope and limits |
 | --- | --- | --- |
 | RPG Maker MZ | 事件文本、同源归并、质量校对、实时定位与安全刷新、图片 OCR 与替换 | Live editing requires a connected playtest. Custom windows and script commands may defer updates. |
 | RPG Maker MV | 文本提取、同原文整理、显示文本补丁、图片预览与本地 OCR | Extract and review text, manage display patches and edit supported images. Rebuild or restart when prompted. |
@@ -74,8 +85,8 @@ Issues are public. Redact account details, keys, local paths and private transla
 
 ### 下载和启动
 
-1. 打开 [0.3.0.1 测试版](https://github.com/1666059026/Localization-Workbench/releases/tag/v0.3.0.1-beta)，展开 **Assets**，下载 `Localization-Workbench-0.3.0.1-beta-win64.zip`（约 613.4 MiB）。请选文件名含 `win64` 的程序包。GitHub 自动生成的 Source code 压缩包只包含仓库文件。
-2. 在 Windows x64 上把整个 ZIP 解压到可写的新目录，例如 `D:\Workbench`。保留目录结构，双击 `启动.cmd`。也可以直接运行 `前端\bin\汉化工作台.exe`。
+1. 打开 [0.4.0 测试版](https://github.com/1666059026/Localization-Workbench/releases/tag/v0.4.0-beta)，在 **Assets** 中任选一个带有 win64 的 EXE 或 ZIP。请先备份项目、术语、存档和设置。GitHub 自动生成的 Source code 压缩包只有仓库文件。
+2. 运行 EXE，选择可写的短路径，程序会新建 `LW040Beta` 文件夹并启动。使用 ZIP 时，请完整解压到新目录，双击 `启动.cmd`。以后直接从该目录启动，无需再次解压。请勿覆盖旧版。
 3. 首次启动显示简体中文。在右上角或 **全局设置 → 界面语言** 选择 English，重启后仍使用上次选择。界面语言与游戏译文的目标语言分开设置。
 
 主窗口需要 Microsoft Edge WebView2 Runtime。重建 Flash 游戏还需要 Java。首次打开时项目列表和翻译服务配置均为空。
@@ -108,8 +119,8 @@ Issues are public. Redact account details, keys, local paths and private transla
 
 ### Download and launch
 
-1. Open the [0.3.0.1 beta release](https://github.com/1666059026/Localization-Workbench/releases/tag/v0.3.0.1-beta). Under **Assets**, download `Localization-Workbench-0.3.0.1-beta-win64.zip` (about 613.4 MiB). The automatic Source code archives contain only the repository files.
-2. Extract the entire ZIP to a new writable folder such as `D:\Workbench` on Windows x64. Keep the folder structure intact. Double-click `启动.cmd` or run `前端\bin\汉化工作台.exe`.
+1. Open the [0.4.0 beta release](https://github.com/1666059026/Localization-Workbench/releases/tag/v0.4.0-beta) and download either win64 asset (EXE or ZIP). Back up your data. The automatic Source code archives contain only repository files.
+2. Run the EXE and choose a short, writable parent path to create a fresh `LW040Beta` folder. For ZIP, extract everything into a new directory. Use `启动.cmd` for later launches. Keep your old installation.
 3. The first launch uses Simplified Chinese. Choose **English** at the top right or under **全局设置 → 界面语言** (Settings → Interface language). Your choice persists across restarts. Set the target language for translations separately in the project.
 
 The main window requires Microsoft Edge WebView2 Runtime. Flash rebuilds also require Java. A fresh installation starts with an empty project list and no translation services configured.
@@ -140,14 +151,16 @@ Open **Settings → Add service**. Choose the protocol and enter the endpoint, m
 
 ## 文件校验 · File verification
 
-在 ZIP 所在目录打开 PowerShell，运行以下命令，将结果与发布页的 `.sha256` 文件比对。  
+在下载目录打开 PowerShell，按实际文件选择命令并与发布页的校验文件比对。<br>
 Open PowerShell in the download folder, run the command below and compare the hash with the release’s `.sha256` file.
 
 ```powershell
-Get-FileHash -Algorithm SHA256 .\Localization-Workbench-0.3.0.1-beta-win64.zip
+Get-FileHash -Algorithm SHA256 .\Localization-Workbench-0.4.0-beta-win64.exe
+Get-FileHash -Algorithm SHA256 .\Localization-Workbench-0.4.0-beta-win64.zip
 ```
 
-**SHA-256**　`3aaa4d6bc88d29b99bea323caca75359b394bfdcc5c8041935f99fe2170c233f`
+**EXE SHA-256**　`491073c386f0c208722bd29d5a843e7157f45109e3204bcf7e335bb6acc72320`<br>
+**ZIP SHA-256**　`04a014ae3e85518692f71528fd08b9f0cb5ea660b63dd33e0d0c735c3bd8f586`
 
 部分引擎日志和诊断信息保留原文。第三方许可见包内 `ThirdPartyNotices`、`字体` 和 `工具`。  
 Some engine logs and diagnostics retain their original language. Third-party notices are included under `ThirdPartyNotices`, `字体` and `工具`.
