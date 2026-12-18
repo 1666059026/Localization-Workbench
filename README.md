@@ -4,9 +4,13 @@ https://github.com/user-attachments/assets/74180dde-8592-4a69-84c0-33a756c5face
 
 # 汉化工作台 · Localization Workbench
 
-**0.4.0 Beta · Windows x64**　[下载 EXE · Self-extracting EXE](https://github.com/1666059026/Localization-Workbench/releases/download/v0.4.0-beta/Localization-Workbench-0.4.0-beta-win64.exe) · [便携 ZIP · Portable ZIP](https://github.com/1666059026/Localization-Workbench/releases/download/v0.4.0-beta/Localization-Workbench-0.4.0-beta-win64.zip) · [发布说明 · Release notes](https://github.com/1666059026/Localization-Workbench/releases/tag/v0.4.0-beta) · [校验文件 · SHA-256](https://github.com/1666059026/Localization-Workbench/releases/download/v0.4.0-beta/Localization-Workbench-0.4.0-beta-win64.sha256)
+**0.4.0 Beta 2 · Windows x64**　[下载 EXE · Self-extracting EXE](https://github.com/1666059026/Localization-Workbench/releases/download/v0.4.0-beta.2/Localization-Workbench-0.4.0-beta.2-win64.exe) · [便携 ZIP · Portable ZIP](https://github.com/1666059026/Localization-Workbench/releases/download/v0.4.0-beta.2/Localization-Workbench-0.4.0-beta.2-win64.zip) · [发布说明 · Release notes](https://github.com/1666059026/Localization-Workbench/releases/tag/v0.4.0-beta.2) · [校验文件 · SHA-256](https://github.com/1666059026/Localization-Workbench/releases/download/v0.4.0-beta.2/Localization-Workbench-0.4.0-beta.2-win64.sha256)
 
 ### 0.4.0 更新摘要 / What's new
+
+Beta 2 补齐 MZ 静态提取中的 AI 注释过滤。已有项目保持原样。五款样本的实测范围与 V4 计划见[中英文日志](CHANGELOG.md)。
+
+Beta 2 restores AI comment filtering in MZ static extraction. Existing projects are unchanged. See the [changelog](CHANGELOG.md) for five tested samples and V4 plans.
 
 - **新增**　拖入游戏并按适配能力启动或翻译，专业模式支持编辑后隔离试玩。新增本地包管理、前作术语复用和翻译费用预留。
 - **修复**　改进部分成功任务的恢复、语境去重、中文字体和多引擎显示，补齐三套 Ren’Py SDK。
@@ -61,7 +65,7 @@ In a connected RPG Maker MZ playtest, follow the line on screen, edit it and cho
 
 ## 引擎支持 · Engine support
 
-| 引擎 / Engine | 0.4.0 测试版 | Scope and limits |
+| 引擎 / Engine | 0.4.0 测试版 2 | Scope and limits |
 | --- | --- | --- |
 | RPG Maker MZ | 事件文本、同源归并、质量校对、实时定位与安全刷新、图片 OCR 与替换 | Live editing requires a connected playtest. Custom windows and script commands may defer updates. |
 | RPG Maker MV | 文本提取、同原文整理、显示文本补丁、图片预览与本地 OCR | Extract and review text, manage display patches and edit supported images. Rebuild or restart when prompted. |
@@ -85,7 +89,7 @@ Issues are public. Redact account details, keys, local paths and private transla
 
 ### 下载和启动
 
-1. 打开 [0.4.0 测试版](https://github.com/1666059026/Localization-Workbench/releases/tag/v0.4.0-beta)，在 **Assets** 中任选一个带有 win64 的 EXE 或 ZIP。请先备份项目、术语、存档和设置。GitHub 自动生成的 Source code 压缩包只有仓库文件。
+1. 打开 [0.4.0 测试版 2](https://github.com/1666059026/Localization-Workbench/releases/tag/v0.4.0-beta.2)，在 **Assets** 中任选一个带有 win64 的 EXE 或 ZIP。请先备份项目、术语、存档和设置。GitHub 自动生成的 Source code 压缩包只有仓库文件。
 2. 运行 EXE，选择可写的短路径，程序会新建 `LW040Beta` 文件夹并启动。使用 ZIP 时，请完整解压到新目录，双击 `启动.cmd`。以后直接从该目录启动，无需再次解压。请勿覆盖旧版。
 3. 首次启动显示简体中文。在右上角或 **全局设置 → 界面语言** 选择 English，重启后仍使用上次选择。界面语言与游戏译文的目标语言分开设置。
 
@@ -119,7 +123,7 @@ Issues are public. Redact account details, keys, local paths and private transla
 
 ### Download and launch
 
-1. Open the [0.4.0 beta release](https://github.com/1666059026/Localization-Workbench/releases/tag/v0.4.0-beta) and download either win64 asset (EXE or ZIP). Back up your data. The automatic Source code archives contain only repository files.
+1. Open the [0.4.0 Beta 2 release](https://github.com/1666059026/Localization-Workbench/releases/tag/v0.4.0-beta.2) and download either win64 asset (EXE or ZIP). Back up your data. The automatic Source code archives contain only repository files.
 2. Run the EXE and choose a short, writable parent path to create a fresh `LW040Beta` folder. For ZIP, extract everything into a new directory. Use `启动.cmd` for later launches. Keep your old installation.
 3. The first launch uses Simplified Chinese. Choose **English** at the top right or under **全局设置 → 界面语言** (Settings → Interface language). Your choice persists across restarts. Set the target language for translations separately in the project.
 
@@ -155,12 +159,12 @@ Open **Settings → Add service**. Choose the protocol and enter the endpoint, m
 Open PowerShell in the download folder, run the command below and compare the hash with the release’s `.sha256` file.
 
 ```powershell
-Get-FileHash -Algorithm SHA256 .\Localization-Workbench-0.4.0-beta-win64.exe
-Get-FileHash -Algorithm SHA256 .\Localization-Workbench-0.4.0-beta-win64.zip
+Get-FileHash -Algorithm SHA256 .\Localization-Workbench-0.4.0-beta.2-win64.exe
+Get-FileHash -Algorithm SHA256 .\Localization-Workbench-0.4.0-beta.2-win64.zip
 ```
 
-**EXE SHA-256**　`491073c386f0c208722bd29d5a843e7157f45109e3204bcf7e335bb6acc72320`<br>
-**ZIP SHA-256**　`04a014ae3e85518692f71528fd08b9f0cb5ea660b63dd33e0d0c735c3bd8f586`
+**EXE SHA-256**　`101eb1a9fc79054f1e451616d2218a7b36cd178841eaa2a563ceaff7069d4cd1`<br>
+**ZIP SHA-256**　`25ef08f0dab47114b8f60cb2759bcd06e04b63d3702738e856aaf78109ae531d`
 
 部分引擎日志和诊断信息保留原文。第三方许可见包内 `ThirdPartyNotices`、`字体` 和 `工具`。  
 Some engine logs and diagnostics retain their original language. Third-party notices are included under `ThirdPartyNotices`, `字体` and `工具`.
