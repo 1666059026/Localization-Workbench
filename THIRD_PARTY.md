@@ -1,5 +1,5 @@
 # Third-party materials / 第三方材料
-See ThirdPartyNotices and the licenses shipped with each component. The following upstream source locations cover the versions reviewed for this beta. Native builds include local patches and are not certified as bit-for-bit reproducible.
+See ThirdPartyNotices and the licenses shipped with each component. The following upstream source locations cover the versions reviewed for the Beta 2 baseline. Native builds include local patches and are not certified as bit-for-bit reproducible.
 
 - [FFDec](https://codeload.github.com/jindrapetrik/jpexs-decompiler/zip/24fbc0ecbab63687be227b0e75c2959a13071857) 23b1255dfcfb74a0d030fab4d134ecb962a4221b651ee045a99a054bfa4ebb7a
 - [fla](https://codeload.github.com/jindrapetrik/jpexs-fla-convert/zip/6d4a715ef8c4fe06675a186b9dcc286b9c841c04) d43d754aa69919a072fd6e020d52f0f000c129ce67955de7f17d457c97ceb81d
@@ -32,3 +32,7 @@ See ThirdPartyNotices and the licenses shipped with each component. The followin
 - [Ruffle](https://github.com/ruffle-rs/ruffle)
 - [UnityPy](https://github.com/K0lb3/UnityPy) — see ThirdPartyNotices/UnityPy-local-changes.txt.
 - UniversalUnityDemosaics 1.4.6.0 source is included in ThirdPartyNotices.
+
+## V4 developer preview 1
+
+The preview retains the baseline notices. For sfextract 0.0.8 and pefile 2024.8.26 see ThirdPartyNotices/Steam and the bundled wheel metadata.

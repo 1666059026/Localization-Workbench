@@ -1,3 +1,66 @@
+# 汉化工作台 V4 进展 · 0.4.0-dev.1 开发预览版
+
+**Windows x64 · 预发布**　这次可以在支持的 RPG Maker MV 项目中，从专业端修改译文，重开工作台后在玩家端用本地译文启动游戏，再撤销修改并核对画面。V4 仍在开发，多引擎的验证范围不同。
+
+## 下载与使用
+
+- 选择一个 `win64.exe` 自解压包或 `win64.zip` 便携包。两者包含同一套程序。需要 WebView2。程序未签名，请核对随附的 SHA-256。
+- 先备份项目，在新的可写短路径下解压到 `LW040Dev1`。ZIP 完整解压后双击 `启动.cmd`。窗口显示「0.4.0 开发版」，具体构建号见 `发布信息.json`。保留旧版本，不要覆盖安装。
+- 包内提供空白工作区，不附带游戏、测试语料、私人项目或翻译密钥。建议先用副本体验纯本地启动。在线补译需要自行配置并授权，服务商可能收费。
+
+## 已经可以做什么
+
+- **发现游戏**　整合 Steam 多库和其他本地目录扫描，区分同名游戏、多个启动入口和安装状态，用版本及资源指纹识别变化，支持增量扫描和中断恢复。
+- **复用本地译文**　按项目修订、已启用文字包、术语和翻译记忆核对可用内容。支持预估覆盖，保留重复原文的不同位置，保护人工修订与明确清空。
+- **编辑与试玩**　玩家和专业模式共享项目及修订。按具体游戏能力使用隔离构建、运行时映射或原译切换。MV 样本中，专业端将音量选项改为「配乐音量」，重启后从玩家页启动可见修改，撤销再启动恢复「背景音乐」。两次均未请求外部翻译。
+- **更新与恢复**　Ren’Py 双版本样本继承主脚本 3,250 处，另补 11 条，重复导入新增为 0。MZ 在实际游戏与本机模拟服务组合下验证了等待时继续运行、合并重复请求和拦截迟到结果。
+
+## 实机验证范围
+
+| 引擎 | 本轮及已有证据 | 尚存限制 |
+|---|---|---|
+| RPG Maker MZ | 已验证部分场景原译切换、纠错、刷新和游戏回执 | 插件和场景差异仍会影响刷新 |
+| RPG Maker MV | Ark of Artemis 1.6.1 完成实际界面编辑、保存、重启、启动、撤销 | 样本采用 3 / 5,859 个位置，重建和试玩校验可能耗时数分钟 |
+| Ren’Py | Magebuster 在 Ren’Py 8.1 环境的引言显示中文，隔离画面与既有样本一致 | 引言采用测试脚本定位，未覆盖完整剧情 |
+| Unity Mono | 2021.1.29f1 x64 隔离样本用临时本地词表实显 4 个中文菜单项 | 支持者链接仍为日文，正文覆盖待验，个别 TMP 接口有兼容警告 |
+| Flash / SWF | Mode 在 Ruffle 中显示中文入口与开始提示 | 测试构建翻译 6 / 32 条，仍有英文，部分按钮对比度偏低 |
+
+XP/VX、Wolf RPG、Egret 等路径已有探索或静态提取记录。Unity IL2CPP、Unreal 等未通过完整产品验收。不能从单个样本推断整个引擎兼容。
+
+## 工程整合与修复
+
+- 合并同类引擎业务入口，让玩家、专业端和命令行复用公共服务。保留存在编译差异的 Unity 修改器实现。
+- 修复从工作台目录外发起翻译估算时子进程目录不匹配的问题，保留项目及停止文件的原始位置。复测人工 CSV 导出、离线估算与受保护条目跳过。
+- 改进重复试玩副本管理、模块加载和错误退出码。开发工作树占用通过去重与外部归档缩减约 50%，该数字只描述开发目录，不代表下载体积或磁盘净释放量。
+
+## V4 总进度与知识库
+
+开发阶段已对账 645 个候选安装项，458 个有版本，119 个缺版本，35 个弱识别，3 个冲突，30 个未识别。这是扫描覆盖，不能当作可汉化游戏数量。
+
+评测数据有 4,291,137 个原文位置、2,295,760 条独立原文。资产库记录 132,744 行、133,223 个来源位置、31,964 个归一原文键、49,832 个翻译对键。24,142 个确认位置中有 17,329 个缺明确源语种，另有 89,755 个外部候选位置待审。以上是开发评测统计，下载包不含这些内容。运行库索引更新完成 11 表及 423 次查询一致性核对。
+
+**跨作品整句实际采用仍为 0。** 同系列样本的 4 个人名匹配、96 条提示与整句分开计数。隔离实机自然看到 1 个人名。唯一范围内的整句参考在目标的 6,200 个对白和选项位置没有完整匹配，片段相似未自动替换。没有可靠的费用节省金额。
+
+最近一次会审的 12 项核心目标中，运行库索引部署完成，5 项有样本证据，6 项部分完成。58 条工程任务另计，12 项完成、22 项样本通过、22 项部分完成、2 项缺独立证据。两套统计有重叠，不能换算成整体完成率。
+
+## 构建与安装验证
+
+本次以 245 项已核验输入构建，交付 94 个运行组件、11,867 个清单文件。已核对 Ren’Py 8.3.2、8.3.4、8.5.3 三套 SDK。原生 Windows 新目录解包、首次与再次启动、玩家和专业模式切换通过。0.3.0.1、0.4.0 Beta 2 与本预览版之间的离线项目往返测试中，406 个样本文件保持一致。未在独立干净系统复测，实机记录来自相同源码基线的隔离验证。
+
+## 下一步
+
+优先取得获准跨作品整句复用的实机正例，完善 Unity 正文应用、Ren’Py 和 Flash 前端操作、跨版本增量汉化。继续减少启动及重复构建开销，扩大非 MZ 异步补译、缓存撤销和费用保护验证。正式发布仍需集中验收。
+
+## English summary
+
+**Windows x64 developer preview.** Choose the self-extracting EXE or the portable ZIP. Verify SHA-256, back up existing projects and use a fresh writable folder. WebView2 is required. Launch `启动.cmd` after extracting the ZIP. The window shows 0.4.0 Dev. The exact build is recorded in `发布信息.json`. The unsigned build starts with an empty workspace. No games, private memories or API keys are bundled.
+
+The MV sample completed a real editor save, app restart, offline player launch and undo with the result visible in-game. MZ has scene-specific live editing and asynchronous translation tests with a mock service. Ren’Py has an observed introduction and a separate version migration test. Unity Mono rendered four menu items using a temporary glossary. Flash still has untranslated text and low-contrast controls. Rebuilding playtest copies can take minutes.
+
+This preview fixes translation estimates launched outside the workbench directory. The scan covered 645 candidate installations. These counts describe test coverage only. Cross-game full-sentence reuse remains unproven. The next priorities are verified reuse, dialogue coverage, incremental updates, faster launches and more end-to-end tests outside MZ.
+
+---
+
 # 汉化工作台 0.4.0 测试版 2 · Localization Workbench 0.4.0 Beta 2
 
 **Windows x64 · 公开测试版**　请保留旧版和项目备份，在新的短路径下运行。EXE 与 ZIP 选一种即可。EXE 解压后启动工作台，ZIP 需完整解压后打开 `启动.cmd`。本版未签名，请通过本项目的 GitHub Release 下载并核对 SHA-256。
