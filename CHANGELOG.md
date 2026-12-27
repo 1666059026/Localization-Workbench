@@ -1,3 +1,52 @@
+# 汉化工作台 0.4.3 测试版 · Localization Workbench 0.4.3 Beta
+
+Windows x64 · V4 · GitHub 预发布
+
+## 先试一次本地改稿
+
+1. 选择自解压 EXE 或便携 ZIP，二选一。确认 SHA-256 后解压到全新可写短路径。程序未签名，需要 Microsoft Edge WebView2 运行时。请保留旧安装和项目备份，避免覆盖解压。
+2. 打开 `LW043Beta`，双击 `启动.cmd`。窗口应显示「汉化工作台 0.4.3 测试版」。首次使用请导入游戏副本，在支持的项目里选择「纯本地启动」。
+3. 进入可定位的对白，选择「读取当前页面原文」。双击目标行，核对原文与当前显示后保存。受支持的 Ren’Py 标准对白可点「预览改稿」。切到专业模式核对同一条，重开试玩再看修改是否保留。
+4. 查看历史来源时，打开「汉化资产中心 → 按来源查找」。可按记忆或术语、源语种、目标语种、项目或游戏、引擎及来源类型组合筛选。专业编辑器可从指定项目查当前句。筛选不会扩大使用许可。
+
+## 新增与整合
+
+- 玩家与专业编辑器共享项目、修订、来源和会话。可以核对原文与实际画面，对不合适的已有译文进行纠错。支持情况取决于具体游戏的文本定位和刷新能力。
+- 支持按原生键对照 Ren’Py 双语脚本，部分 RPA 归档可直接提取候选。可在专业端复核同文、语向和位置。未审核候选不会自动成为共享译文。
+- 增量汉化可在支持的项目中比较新旧版本，保留能核对的旧译，变动条目交给复核。游戏库、离线预估、启动和修改器入口按实际能力显示。
+- 统一离线命中与同批请求的统计。区分候选、实际采用、画面显示和人工修订。纯本地模式无需翻译 API，在线翻译需另行配置和授权，可能收费。
+
+## 修正
+
+- 修复指定来源在候选截断后被漏查、同文异译误合并以及多行对白位置丢失等问题。保存改稿后保留原有来源，撤权后重新核验引用，保护已保存的个人修订。
+- 修复 Ren’Py 玩家保存后画面尚未刷新，专业端在同一局误报正文不一致的问题。增加会话、位置和脚本内容复核，拒绝将过期预览发到新场景。
+- 修复部分 MV 窗口中省略号读得到却画不出来、首次改稿丢失位置来源的问题。改善本地预检、重复查询和同批调度。
+- 改进 Unity Mono 正文与多行映射、角色和版本校验，以及部分 Ren’Py 脚本边界与归档解析。调整运行依赖装配，保留三套 Ren’Py SDK。
+
+## 实测范围与已知限制
+
+- 下列数据来自本轮开发与隔离实机验收，采用已许可的本地测试数据。Steam 11 款样本观察到 36 个中文文字位置，图片另计 1 处。Unity Mono 隔离样本另验证 2 个菜单和 1 处正文。没有将整部游戏或整个引擎标为通过。
+- 跨游戏临时授权共实显 18 个位置，自动 11 处（10 句对白、1 个菜单）、人工选用 7 处。该项与画面统计有重叠。临时授权已撤销，公开包使用空白资产库，不含游戏、私人项目、测试译文或密钥。
+- 在 Benefitship 的标准对白中，两次不同改稿都经重启复核。在 RPG Maker MV 样本中核对了同文不同位置及画布显示。Ren’Py 同作升级样本中有 3,295 个位置能追到旧译，重复迁移未新增或替换译文。继承数不代表实际绘制数。
+- MZ 插件、MV 自绘窗口、Ren’Py 自定义控件、Flash 字体与 Unity 版本差异仍可能造成漏字、延迟刷新或无法定位。部分改动要重新进入场景、重启或独立构建。首次准备大型游戏可能耗时较长。游戏数值修改仅限已验证功能。
+- 本地模拟服务同批请求实收从 4 次降至 1 次。没有用真实付费服务估算节省金额。下一步继续验证更广泛的跨作品复用、非 MZ 游戏正文、更新继承和异常恢复。
+
+---
+
+## English · 0.4.3 Beta
+
+**Install.** Choose the unsigned Windows x64 self-extractor or portable ZIP. Verify SHA-256, extract to a new writable short path and launch `LW043Beta/启动.cmd`. Microsoft Edge WebView2 is required. Back up projects first and keep the previous install. No games, personal data, translation corpus or API keys are bundled.
+
+**New.** Read the current page and double-click a mapped line to correct an existing translation. Supported Ren’Py dialogue can preview a saved edit in the same session. The editor can filter memories and terminology by language pair, project, game, engine and source. Review keyed bilingual scripts and supported RPA archives, compare versions and reuse eligible older translations. Local-only play does not require a translation API. Online translation is optional and may incur charges.
+
+**Fixed.** Improved retrieval for a selected source, conflicting translations, multiline mapping, attribution after edits, stale Ren’Py screens, missing MV punctuation, Unity Mono dialogue updates, script parsing and redundant batch requests. The package includes the runtime refresh component and three Ren’Py SDK versions.
+
+**Evidence and limits.** Isolated runs covered 36 text locations and one image across 11 Steam samples. A separate Unity Mono sample covered two menus and one dialogue location. Temporary cross-game permissions covered 18 displayed locations, including 10 automatic sentences, one automatic menu and seven manual selections. These overlap with the display counts. Temporary permissions were revoked. Both tested edits to one Benefitship line survived restart. A Ren’Py upgrade traced 3,295 positions to earlier translations. A local mock batch produced one request instead of four. No paid savings were measured.
+
+Results are specific to the tested versions and scenes. Custom controls, plug-ins, fonts and game updates can prevent mapping or require a scene change, restart or rebuild. Broader cross-game reuse, non-MZ dialogue, upgrade and recovery testing remain in progress.
+
+---
+
 # 汉化工作台 V4 进展 · 0.4.0-dev.1 开发预览版
 
 **Windows x64 · 预发布**　这次可以在支持的 RPG Maker MV 项目中，从专业端修改译文，重开工作台后在玩家端用本地译文启动游戏，再撤销修改并核对画面。V4 仍在开发，多引擎的验证范围不同。

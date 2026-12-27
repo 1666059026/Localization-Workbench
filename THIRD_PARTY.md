@@ -36,3 +36,7 @@ See ThirdPartyNotices and the licenses shipped with each component. The followin
 ## V4 developer preview 1
 
 The preview retains the baseline notices. For sfextract 0.0.8 and pefile 2024.8.26 see ThirdPartyNotices/Steam and the bundled wheel metadata.
+
+## 0.4.3 Beta
+
+The Windows package retains the existing third-party notices, including the Steam packaging tools. Ren’Py SDKs 8.3.2, 8.3.4 and 8.5.3 are included. The installed licenses are under `ThirdPartyNotices` and the individual component directories.
