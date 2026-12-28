@@ -1,3 +1,42 @@
+# 汉化工作台 0.4.4 测试版 · Localization Workbench 0.4.4 Beta
+
+Windows x64 · GitHub 预发布 · 2026-12-29 (UTC+8)
+
+## 如何复用一句旧译文
+
+1. 在专业模式「翻译编辑」中选中一句原文，打开「记忆 → 核对其他项目的同句记忆」。
+2. 还没登记来源时，点「从双语来源只提取同句」。可查当前句或编辑器筛选范围，支持部分 Ren’Py TL、RPA、同键 JSON 和带稳定标识的 CSV。
+3. 核对源语言、目标语言、说话人和版本。待审核记录不会直接进入游戏。只想参考时保留参考权限，需要试玩时按位置授权。手工采用后，译文作为项目修订保存。
+4. 在支持的游戏中选择「纯本地启动」，到原场景核对中文。双击可定位的当前文本可以改稿。切换模式后仍可在同一局继续校对。
+
+## 修复与整合
+
+- 修复查询空白本地工作区时漏查已有资产、部分语种别名漏配及同一来源在第二个位置取得许可后挤掉第一个位置的问题。每个位置可以单独撤销。术语提示与整句命中分开统计。
+- 切换双语来源格式时清除不适用的表单选项。同版本的来源内容发生变化时，阻止新旧内容分批混入。遇到缺少原文、键冲突或旧版本不符时保留复核边界。
+- 修复部分 MV 连续保存后定位丢失、语言列撤回错误及修改器重复启动带来的等待。改善玩家端与专业端的当前文本联动，修正部分 Unity、Ren’Py 及 Flash 的恢复与预览状态。
+- 保留三套 Ren’Py SDK 的 Windows 环境，去除无关平台的运行文件。ZIP 和 EXE 内含同一套组件。
+
+## 实测范围与限制
+
+- 在隔离的 RPG Maker MV 和 Ren’Py 样本中，定点回放验证了 4 个已授权位置的自动显示，涉及 3 条不同原文。另有 1 条从 Ren’Py 双语资源取出、经编辑器手动采用的对白，在 MV 重启后显示。撤销试玩许可可恢复未改稿位置的原文，已手工保存的项目修订仍保留。这些数字只描述本次样本。
+- 开发期还验证了 MZ 同页撤回、Unity Mono 部分正文改稿与跨模式联动，以及 Flash 的 Ruffle 重建预览。Flash 部分改动需要重建。自定义界面、图片文字和特定插件仍可能无法定位，首次加载和游戏刷新可能有延迟。
+- 本次在原生 Windows 新目录验证启动、两种模式切换、离线预览及 5 个旧 Unity 项目样本的升级和回退。未覆盖独立全新系统、所有游戏或付费翻译服务。没有附带游戏、用户项目、测试译文、授权或 API 密钥。新安装的记忆库为空。
+- 后续 V4 重点仍是扩大可靠语料覆盖、改善启动和显示延迟，并按引擎及版本完善实际游戏验收。
+
+## 安装
+
+选择下方 **win64.exe** 或 **win64.zip** 其中一个，按 `.sha256` 核对下载。保留旧安装和项目备份，解压到可写的新短路径。进入 `LW044Beta` 双击 `启动.cmd`。程序未签名，需要 Microsoft Edge WebView2 Runtime。Flash 重建还需 Java。GitHub 自动生成的源码压缩包仅包含公开仓库文件。
+
+## English
+
+- **Reuse a line.** In the professional editor, select a source line and check the Memory panel for exact matches from other projects. Search one line or the filtered selection in supported Ren’Py TL files and archives, keyed JSON or keyed CSV pairs. Review the language pair, context and scope before use.
+- **Fixes.** The workbench now finds eligible memories when the local workspace is empty, handles regional language aliases and tracks permissions independently for each target position. It blocks mixed revisions of the same source across separate imports. The update also fixes stale form options, MV editing and undo issues, repeated modifier startup and several live session and preview problems.
+- **Scope.** Isolated scene replays in MV and Ren’Py displayed four approved positions across three distinct source strings. One additional manually adopted line from Ren’Py appeared after an MV restart. Revoking a trial removes temporary use while preserving saved edits. Terms and pending pairs do not count as applied sentences.
+- **Limits.** MZ, Unity Mono and Flash checks cover selected workflows. Flash can require a rebuild. Custom screens, images and some plugins may still lack a reliable location. Startup and redraw delays vary. Further V4 work will focus on coverage, latency and testing across game versions.
+- **Install.** Verify the SHA-256 of either Windows x64 download. Extract to a new short writable path, keep your backups and run `启动.cmd` inside `LW044Beta`. This unsigned beta needs WebView2. Flash rebuilds also require Java. Both formats include the same Windows payload and a blank library. Local checks covered two UI modes and upgrade and rollback on five Unity project fixtures. No fresh OS or paid translation service was tested.
+
+---
+
 # 汉化工作台 0.4.3 测试版 · Localization Workbench 0.4.3 Beta
 
 Windows x64 · V4 · GitHub 预发布

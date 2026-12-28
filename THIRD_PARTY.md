@@ -40,3 +40,9 @@ The preview retains the baseline notices. For sfextract 0.0.8 and pefile 2024.8.
 ## 0.4.3 Beta
 
 The Windows package retains the existing third-party notices, including the Steam packaging tools. Ren’Py SDKs 8.3.2, 8.3.4 and 8.5.3 are included. The installed licenses are under `ThirdPartyNotices` and the individual component directories.
+
+## 0.4.4 Beta
+
+本版沿用上版的第三方组件声明。Windows 包保留 Ren’Py SDK 8.3.2、8.3.4、8.5.3 的 Windows 及共用文件，移除了相应的 Linux 和 macOS 专用运行文件。详见包内 `ThirdPartyNotices` 和各组件目录。
+
+The Windows build retains the three Ren’Py SDK versions and their shared files. Linux and macOS runtime files were omitted. See the existing source references above and the notices included with the components.
