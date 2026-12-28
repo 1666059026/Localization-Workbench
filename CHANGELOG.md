@@ -1,6 +1,12 @@
 # 汉化工作台 0.4.4 测试版 · Localization Workbench 0.4.4 Beta
 
-Windows x64 · GitHub 预发布 · 2026-12-29 (UTC+8)
+**当前版本 · Current beta**　Windows x64 · GitHub 预发布 · 2026-12-29 (UTC+8)
+
+[**0.4.4 更新说明 · Release notes**](https://github.com/1666059026/Localization-Workbench/releases/tag/v0.4.4) · [下载 EXE](https://github.com/1666059026/Localization-Workbench/releases/download/v0.4.4/Localization-Workbench-0.4.4-win64.exe) · [便携 ZIP](https://github.com/1666059026/Localization-Workbench/releases/download/v0.4.4/Localization-Workbench-0.4.4-win64.zip) · [SHA-256](https://github.com/1666059026/Localization-Workbench/releases/download/v0.4.4/Localization-Workbench-0.4.4-win64.sha256)
+
+本次更新让你能从已有双语资料中找出当前对白，按位置试用并单独撤销译文。修复了 MV 连续改稿丢失位置、修改器重复启动及分批导入混入旧译文的问题。
+
+Find a line in bilingual files, try it at a specific location and revoke that permission independently. This release also fixes MV editing, repeated modifier startup and mixed revisions during import.
 
 ## 如何复用一句旧译文
 
@@ -36,6 +42,11 @@ Windows x64 · GitHub 预发布 · 2026-12-29 (UTC+8)
 - **Install.** Verify the SHA-256 of either Windows x64 download. Extract to a new short writable path, keep your backups and run `启动.cmd` inside `LW044Beta`. This unsigned beta needs WebView2. Flash rebuilds also require Java. Both formats include the same Windows payload and a blank library. Local checks covered two UI modes and upgrade and rollback on five Unity project fixtures. No fresh OS or paid translation service was tested.
 
 ---
+
+<details>
+<summary>历史更新记录 · Previous releases</summary>
+
+[返回 0.4.4 更新说明 · Read the 0.4.4 release notes](https://github.com/1666059026/Localization-Workbench/releases/tag/v0.4.4)
 
 # 汉化工作台 0.4.3 测试版 · Localization Workbench 0.4.3 Beta
 
@@ -208,3 +219,5 @@ Keep your previous installation and back up your projects. Choose the self-extra
 **Test scope** — Development and candidate runs covered opening dialogue, switching and edit receipts in MZ 1.8.1 (720a, game 1.2.0), existing Chinese dialogue and rebuilt titles in MV (Ark of Artemis), Chinese dialogue and relaunched titles in Ren’Py (ElectricSheep 0810 R46), switching and menu revisions after relaunch in Unity Mono (RJ01704529), and rebuilt buttons in Flash AS3 (Mode). These samples do not establish universal compatibility. Beta 2 was checked in fresh local directories without replaying every game.
 
 **V4 plans** — Scan local libraries, expand engine and version coverage, extract language data at scale and combine a local knowledge base with low-latency lookup and authorized asynchronous AI translation. Major changes are planned. Our goal is to fix and regression-test all known bugs, prioritizing engine integration, display, installation and recovery. Report issues with steps and redacted screenshots.
+
+</details>

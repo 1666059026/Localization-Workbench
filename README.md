@@ -1,8 +1,10 @@
-https://github.com/user-attachments/assets/74180dde-8592-4a69-84c0-33a756c5face
-
 # 汉化工作台 · Localization Workbench
 
-**0.4.4 Beta · Windows x64**　[下载 EXE · Self-extracting EXE](https://github.com/1666059026/Localization-Workbench/releases/download/v0.4.4/Localization-Workbench-0.4.4-win64.exe) · [便携 ZIP · Portable ZIP](https://github.com/1666059026/Localization-Workbench/releases/download/v0.4.4/Localization-Workbench-0.4.4-win64.zip) · [发布说明 · Release notes](https://github.com/1666059026/Localization-Workbench/releases/tag/v0.4.4) · [校验文件 · SHA-256](https://github.com/1666059026/Localization-Workbench/releases/download/v0.4.4/Localization-Workbench-0.4.4-win64.sha256)
+## [0.4.4 测试版 · 0.4.4 Beta](https://github.com/1666059026/Localization-Workbench/releases/tag/v0.4.4)　Windows x64
+
+**2026-12-29 · [下载 EXE · Self-extracting EXE](https://github.com/1666059026/Localization-Workbench/releases/download/v0.4.4/Localization-Workbench-0.4.4-win64.exe) · [便携 ZIP · Portable ZIP](https://github.com/1666059026/Localization-Workbench/releases/download/v0.4.4/Localization-Workbench-0.4.4-win64.zip)**
+
+[0.4.4 更新说明与已知问题 · Release notes](https://github.com/1666059026/Localization-Workbench/releases/tag/v0.4.4) · [校验文件 · SHA-256](https://github.com/1666059026/Localization-Workbench/releases/download/v0.4.4/Localization-Workbench-0.4.4-win64.sha256) · [中英文更新日志 · Changelog](CHANGELOG.md)
 
 ### 0.4.4 新增与修正 · What changed
 
@@ -12,18 +14,20 @@ https://github.com/user-attachments/assets/74180dde-8592-4a69-84c0-33a756c5face
 
 **验证范围。** MV 和 Ren’Py 隔离样本中，4 处按位置授权的译文自动显示，另有 1 条手动采用的跨游戏对白在 MV 重启后显示。下载包使用空白资产库，待审候选与术语提示不会自动成为整句译文。
 
-**English.** Check a line against other projects or matching keys in supported TL, RPA, JSON and CSV files. Review the context and usage scope before applying it. This beta fixes per-position permissions, mixed source versions, MV editing and modifier delays. Four approved positions displayed automatically in isolated tests. One manually adopted line persisted after an MV restart. Downloads start with a blank library.
+**导入保护。** 切换双语表格式时，工作台会清除上一种格式的专属选项。分批导入时，如果同一版本的来源文件内容发生变化，工作台会阻止新旧译文混入。
 
-[完整中英文更新日志及已知问题 / Changelog and known issues](CHANGELOG.md) · [0.4.3](https://github.com/1666059026/Localization-Workbench/releases/tag/v0.4.3) · [0.4.0-dev.1](https://github.com/1666059026/Localization-Workbench/releases/tag/v0.4.0-dev.1) · [Beta 2](https://github.com/1666059026/Localization-Workbench/releases/tag/v0.4.0-beta.2) · [历史版 0.3.0.1 / Previous release](https://github.com/1666059026/Localization-Workbench/releases/tag/v0.3.0.1-beta)
+**English.** Check a line against other projects or matching keys in supported TL, RPA, JSON and CSV files. Review the context and usage scope before applying it. This beta fixes per-position permissions, mixed source versions, MV editing and modifier delays. Four approved positions displayed automatically in isolated tests. One manually adopted line persisted after an MV restart. Downloads start with a blank library.
 
 [中文教程](#中文教程) · [English guide](#english-guide) · [引擎支持 · Engines](#引擎支持--engine-support) · [反馈 · Issues](https://github.com/1666059026/Localization-Workbench/issues/new?template=bug.md) · [赞助与定制 · Support](https://1666059026.github.io/Localization-Workbench/)
 
 在游戏里找到一句对白，回到编辑器修改，再到原场景核对效果。  
 Find a line in the game, edit it in the workbench and check the result in context.
 
+### 操作演示 · Demos
+
+https://github.com/user-attachments/assets/74180dde-8592-4a69-84c0-33a756c5face
+
 https://github.com/user-attachments/assets/04d368fd-8d4e-4bb4-9d9d-4615b05a42a1
-
-
 
 ## 实时汉化 · Live translation
 
@@ -158,8 +162,15 @@ Get-FileHash -Algorithm SHA256 .\Localization-Workbench-0.4.4-win64.exe
 Get-FileHash -Algorithm SHA256 .\Localization-Workbench-0.4.4-win64.zip
 ```
 
-**EXE SHA-256**　`c809c44f25f47bf83d53b8069e27f16463b94358ccabad01c475b0c9476fcbee`<br>
-**ZIP SHA-256**　`719e9ab6455cb676a15ccf3843b09b499d706adb2d7ac86f464f3efe10d7f650`
+**0.4.4 EXE SHA-256**　`37fd02ea38653c2bf4b002bdf0ec5dfe4c63436c4e4c6173d28a80a49ff069f7`<br>
+**0.4.4 ZIP SHA-256**　`498bcea4dfa435496abf9d7a78adab2b3e1effd7e9f4a28eb79201fdde025e91`
 
 部分引擎日志和诊断信息保留原文。第三方许可见包内 `ThirdPartyNotices`、`字体` 和 `工具`。  
 Some engine logs and diagnostics retain their original language. Third-party notices are included under `ThirdPartyNotices`, `字体` and `工具`.
+
+<details>
+<summary>历史版本 · Previous releases</summary>
+
+[0.4.3](https://github.com/1666059026/Localization-Workbench/releases/tag/v0.4.3) · [0.4.0-dev.1](https://github.com/1666059026/Localization-Workbench/releases/tag/v0.4.0-dev.1) · [0.4.0 Beta 2](https://github.com/1666059026/Localization-Workbench/releases/tag/v0.4.0-beta.2) · [0.3.0.1](https://github.com/1666059026/Localization-Workbench/releases/tag/v0.3.0.1-beta) · [全部历史版本 · All releases](https://github.com/1666059026/Localization-Workbench/releases)
+
+</details>

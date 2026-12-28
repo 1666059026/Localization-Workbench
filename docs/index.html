@@ -3,7 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>支持汉化工作台 · Support Localization Workbench</title>
+  <title>汉化工作台 0.4.4 测试版 · Localization Workbench 0.4.4 Beta</title>
+  <meta name="description" content="汉化工作台 0.4.4 测试版下载、更新说明与已知问题。Localization Workbench 0.4.4 Beta for Windows x64.">
   <style>
     * { box-sizing: border-box }
     body { margin: 0; background: #f7f7f2; color: #132e46; font: 16px/1.7 Inter, "Segoe UI", "Microsoft YaHei", sans-serif }
@@ -33,7 +34,7 @@
       nav, footer { gap: 9px; font-size: 14px }
       section { gap: 30px; padding: 24px 0 }
     }
-    .beta { margin:24px 0 0; padding:22px 24px; border:1px solid #aac0ce; border-radius:14px; background:#fff }
+    .beta { margin:0 0 24px; padding:22px 24px; border:1px solid #aac0ce; border-radius:14px; background:#fff }
     .beta p { margin:8px 0 12px }
     .beta a { display:inline-block; margin-right:16px; margin-top:6px }
   </style>
@@ -44,6 +45,26 @@
     <button id="language" type="button">English</button>
   </nav>
   <main>
+    <aside class="beta" id="release">
+      <div lang="zh-CN">
+        <h2>0.4.4 测试版 · Windows x64</h2>
+        <p>可以从双语表中查找当前句，按位置试用和撤销旧译文。修复了部分 MV 连续改稿后无法定位、修改器重复启动，以及多次导入时混入旧版数据的问题。</p>
+        <a class="cta" href="https://github.com/1666059026/Localization-Workbench/releases/download/v0.4.4/Localization-Workbench-0.4.4-win64.exe">下载 EXE</a>
+        <a href="https://github.com/1666059026/Localization-Workbench/releases/download/v0.4.4/Localization-Workbench-0.4.4-win64.zip">便携 ZIP</a>
+        <a href="https://github.com/1666059026/Localization-Workbench/releases/tag/v0.4.4">0.4.4 更新说明与已知问题</a>
+        <a href="https://github.com/1666059026/Localization-Workbench/releases/download/v0.4.4/Localization-Workbench-0.4.4-win64.sha256">SHA-256 校验文件</a>
+        <p>请保留旧版和项目备份，解压到新目录。首次启动需要 WebView2。</p>
+      </div>
+      <div lang="en">
+        <h2>0.4.4 Beta · Windows x64</h2>
+        <p>Find matching lines in bilingual files and manage translation permissions per location. This update fixes lost MV edit locations, repeated modifier startup and mixed source versions during import.</p>
+        <a class="cta" href="https://github.com/1666059026/Localization-Workbench/releases/download/v0.4.4/Localization-Workbench-0.4.4-win64.exe">Download EXE</a>
+        <a href="https://github.com/1666059026/Localization-Workbench/releases/download/v0.4.4/Localization-Workbench-0.4.4-win64.zip">Portable ZIP</a>
+        <a href="https://github.com/1666059026/Localization-Workbench/releases/tag/v0.4.4">0.4.4 release notes and known issues</a>
+        <a href="https://github.com/1666059026/Localization-Workbench/releases/download/v0.4.4/Localization-Workbench-0.4.4-win64.sha256">SHA-256 checksums</a>
+        <p>Keep your old installation and project backups. Extract to a new folder. WebView2 is required.</p>
+      </div>
+    </aside>
     <header>
       <div>
         <h1 lang="zh-CN">支持汉化工作台</h1>
@@ -53,7 +74,6 @@
       </div>
       <img src="harbor.png" width="584" height="340" alt="">
     </header>
-    <aside class="beta"><div lang="zh-CN"><h2>0.4.4 测试版 · Windows x64</h2><p>在编辑器按原文查找双语资料，按位置试用旧译文。修复部分 MV 连续改稿、撤回和修改器响应问题。请保留旧版并解压到新目录。</p><a class="cta" href="https://github.com/1666059026/Localization-Workbench/releases/download/v0.4.4/Localization-Workbench-0.4.4-win64.exe">下载 EXE</a><a href="https://github.com/1666059026/Localization-Workbench/releases/download/v0.4.4/Localization-Workbench-0.4.4-win64.zip">ZIP</a><a href="https://github.com/1666059026/Localization-Workbench/releases/tag/v0.4.4">更新日志与实测范围</a></div><div lang="en"><h2>0.4.4 Beta · Windows x64</h2><p>Find a line in bilingual files and try an authorized translation at a specific location. Fixes include MV editing, undo and modifier delays. Extract to a new directory.</p><a class="cta" href="https://github.com/1666059026/Localization-Workbench/releases/download/v0.4.4/Localization-Workbench-0.4.4-win64.exe">Download EXE</a><a href="https://github.com/1666059026/Localization-Workbench/releases/download/v0.4.4/Localization-Workbench-0.4.4-win64.zip">ZIP</a><a href="https://github.com/1666059026/Localization-Workbench/releases/tag/v0.4.4">Release notes and test scope</a></div></aside>
     <section>
       <article>
         <h2 lang="zh-CN">赞助与支持</h2><h2 lang="en">Sponsorship</h2>
