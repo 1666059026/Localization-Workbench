@@ -1,44 +1,39 @@
 # 汉化工作台 · Localization Workbench
 
-## [0.4.4 测试版 · 0.4.4 Beta](https://github.com/1666059026/Localization-Workbench/releases/tag/v0.4.4)　Windows x64
+让译者在下一款游戏里找回自己确认过的表达，保留每一次修改的出处。  
+Find a translation you approved in another project, review its context and keep its attribution when you use it.
 
-**2026-12-29 · [下载 EXE · Self-extracting EXE](https://github.com/1666059026/Localization-Workbench/releases/download/v0.4.4/Localization-Workbench-0.4.4-win64.exe) · [便携 ZIP · Portable ZIP](https://github.com/1666059026/Localization-Workbench/releases/download/v0.4.4/Localization-Workbench-0.4.4-win64.zip)**
+**[Windows x64 · 0.4.4 测试版修订](https://github.com/1666059026/Localization-Workbench/releases/tag/v0.4.4)　2026-12-30 (UTC+8)**
 
-[0.4.4 更新说明与已知问题 · Release notes](https://github.com/1666059026/Localization-Workbench/releases/tag/v0.4.4) · [校验文件 · SHA-256](https://github.com/1666059026/Localization-Workbench/releases/download/v0.4.4/Localization-Workbench-0.4.4-win64.sha256) · [中英文更新日志 · Changelog](CHANGELOG.md)
+[**下载 EXE**](https://github.com/1666059026/Localization-Workbench/releases/download/v0.4.4/Localization-Workbench-0.4.4-win64.exe)　[**便携 ZIP**](https://github.com/1666059026/Localization-Workbench/releases/download/v0.4.4/Localization-Workbench-0.4.4-win64.zip)　[校验值 / SHA-256](https://github.com/1666059026/Localization-Workbench/releases/download/v0.4.4/Localization-Workbench-0.4.4-win64.sha256)　[版本清单 / Manifest](https://github.com/1666059026/Localization-Workbench/releases/download/v0.4.4/Localization-Workbench-0.4.4-win64.json)　[中英更新日志 / Changelog](CHANGELOG.md)　[操作视频 / Videos](https://1666059026.github.io/Localization-Workbench/#demos)
 
-### 0.4.4 新增与修正 · What changed
+> **12 月 29 日下载过 0.4.4？请重新下载。** 两次发布的版本号和文件名相同。原包没有本轮的备份去重、清理保护和启动核验修正。解压后，主程序 SHA-256 应以 `6576adc25eca` 开头。若是 `e485c3c6a698`，仍为原包。[核对完整摘要](#verify)
+>
+> **Downloaded 0.4.4 on December 29? Please download it again.** The filenames and tag are unchanged. The corrected build includes the new backup and cleanup checks. Look for `6576adc25eca` at the start of the installed application hash. [Verify the full digest](#verify)
 
-**查一条旧译。** 在专业模式「翻译编辑 → 记忆」中选择「核对其他项目的同句记忆」。已有双语文件时，可选「从双语来源只提取同句」，查询当前原文或筛选范围。支持部分 Ren’Py TL、RPA、同键 JSON 和 CSV。先核对语境、版本与权限，再决定是否采用。
+[中文教程](#中文教程) · [English guide](#english-guide) · [引擎与限制 / Engines](#engines) · [历史版本 / History](#versions) · [反馈 / Feedback](https://github.com/1666059026/Localization-Workbench/issues/new?template=bug.md) · [支持项目 / Support](https://1666059026.github.io/Localization-Workbench/#support)
 
-**边玩边改。** 在支持的游戏中，双击可定位的当前文字改稿，再切到专业模式继续校对。修复部分 MV 连续改稿后丢失位置、撤回错误及修改器重复启动的问题。不同位置的离线试玩许可可单独撤销，手工保存的项目修订仍保留。
+## 这次修了什么 · What changed
 
-**验证范围。** MV 和 Ren’Py 隔离样本中，4 处按位置授权的译文自动显示，另有 1 条手动采用的跨游戏对白在 MV 重启后显示。下载包使用空白资产库，待审候选与术语提示不会自动成为整句译文。
+| 场景 | 12 月 30 日修订 | What to expect |
+| --- | --- | --- |
+| 再次备份 | 先核对已有压缩件和输入内容。未改动时复用，变动后先验证再替换。 | Each backup target retains one verified archive. Unchanged content avoids recompression. |
+| 收集文件 | 统一目录、指定文件和内存写入规则，排除旧程序、旧包和运行目录。 | Backup paths now share the same file selection checks. |
+| 清理与启动 | 清理前复查保留件和依赖。启动时校验宿主及共享文件，避免混装。 | Cleanup rechecks retained files and dependencies. Startup checks the installation for mixed components. |
 
-**导入保护。** 切换双语表格式时，工作台会清除上一种格式的专属选项。分批导入时，如果同一版本的来源文件内容发生变化，工作台会阻止新旧译文混入。
+修订 EXE 在本机新目录解压后，11,758 个清单文件与 ZIP 一致。运行清单核对了 83 个宿主组件和 116 个共享组件。测试覆盖双端启动、下方两个样例和三套 Ren’Py SDK 文件检查。  
+We compared all 11,758 listed files after extraction. We verified 83 host and 116 shared components, opened both modes and checked the three bundled Ren’Py SDKs.
 
-**English.** Check a line against other projects or matching keys in supported TL, RPA, JSON and CSV files. Review the context and usage scope before applying it. This beta fixes per-position permissions, mixed source versions, MV editing and modifier delays. Four approved positions displayed automatically in isolated tests. One manually adopted line persisted after an MV restart. Downloads start with a blank library.
+## 从一句译文开始 · Two walkthroughs
 
-[中文教程](#中文教程) · [English guide](#english-guide) · [引擎支持 · Engines](#引擎支持--engine-support) · [反馈 · Issues](https://github.com/1666059026/Localization-Workbench/issues/new?template=bug.md) · [赞助与定制 · Support](https://1666059026.github.io/Localization-Workbench/)
+| [01　确认、重启与备份 · 44 s](https://1666059026.github.io/Localization-Workbench/edit-and-backup.mp4) | [02　跨项目参考与采用 · 43 s](https://1666059026.github.io/Localization-Workbench/memory.mp4) |
+| --- | --- |
+| [![在灯塔邮局打开翻译项目 · Open Lighthouse Post](docs/home.png)](https://1666059026.github.io/Localization-Workbench/edit-and-backup.mp4) | [![在潮汐来信中复核采用来源 · Check attribution in Letters on the Tide](docs/memory.png)](https://1666059026.github.io/Localization-Workbench/memory.mp4) |
+| 在「灯塔邮局」确认一条对白，重启看历史，再试两次备份。 | 在「潮汐来信」核对同句来源。允许当前位置参考，手动填入并保存。 |
+| Confirm an edit, reopen the project and back it up twice. | Review the exact match, grant access for one location and manually save it. |
 
-在游戏里找到一句对白，回到编辑器修改，再到原场景核对效果。  
-Find a line in the game, edit it in the workbench and check the result in context.
-
-### 操作演示 · Demos
-
-https://github.com/user-attachments/assets/74180dde-8592-4a69-84c0-33a756c5face
-
-https://github.com/user-attachments/assets/04d368fd-8d4e-4bb4-9d9d-4615b05a42a1
-
-## 实时汉化 · Live translation
-
-连接 RPG Maker MZ 试玩会话后，工作台可以跟随当前对白定位。修改译文并选择 **确认并保存**，支持安全重绘的对白、角色名和选项会在游戏中更新。遇到带副作用的指令或分页变化，请按游戏回执在下次显示时核对。
-
-In a connected RPG Maker MZ playtest, follow the line on screen, edit it and choose **Confirm and save**. Standard dialogue, speaker names and choices can update in place. If a script or layout change makes a redraw unsafe, check the game response and revisit the line.
-
-![MZ 实时汉化流程示意 · Illustrated MZ editing workflow](media/mz-live.gif)
-
-*流程示意，使用自编对白与绘制的游戏场景。下方截图来自测试版前端的样例预览。*  
-*The animation illustrates the workflow with original dialogue and artwork. Screenshots below show sample data rendered by the beta UI.*
+**实测样例**　“The tide is coming in.” → “涨潮了。” 两个原创 MV 格式样例中，1 条整句经授权和手动采用后，重启仍保留来源。未更改项目时第二次备份复用原文件。视频由修订包的实际操作画面分步剪辑，不含游戏实况。  
+**Sample result**　One saved match retained its source after restart. A repeated backup preserved the original file. Both videos use real workbench screens with original sample data, edited into steps. No gameplay footage or private projects are included.
 
 ## 功能一览 · Highlights
 
@@ -51,18 +46,12 @@ In a connected RPG Maker MZ playtest, follow the line on screen, edit it and cho
 | 图片汉化 · Image localization | 在兼容的 MV / MZ 项目中预览标准加密图片、用本地 OCR 提取文字、预览和替换译图。 | Preview supported encrypted images, run local OCR and replace localized images in MV / MZ. |
 | 自定义翻译 API · Translation services | 在全局设置添加 OpenAI 兼容、Gemini、DeepL 或微软 Translator 接口。 | Configure your preferred endpoint and service. You can also edit manually. |
 
-## 项目中心 · Projects
-
-![项目中心与五类示例项目 · Projects with five sample titles](media/home.png)
-
-## 四语对照 · Parallel text
-
-`Harbor.001` 对应同一句话的英语、日语、简体中文和繁体中文。原生表只读，提交双语候选后仍需人工审核。  
-`Harbor.001` links the English, Japanese, Simplified Chinese and Traditional Chinese versions of one line. The originals are read-only. Imported pairs still require review.
-
-![同一原生键的四语原文 · Four languages under one key](media/languages.png)
+<a id="engines"></a>
 
 ## 引擎支持 · Engine support
+
+以下能力来自各自已验证的版本和样本。本轮没有重新跑全引擎游戏。  
+Capabilities depend on the engine, version and project. The December 30 checks did not include a new in-game test for every engine.
 
 | 引擎 / Engine | 0.4.4 测试版 | Scope and limits |
 | --- | --- | --- |
@@ -104,19 +93,28 @@ Issues are public. Redact account details, keys, local paths and private transla
 
 例如，MZ 原文 `Gold: \V[1]` 可以译为 `金币：\V[1]`。保留整个 `\V[1]`，游戏才会按当前变量值显示金币数量。若连接状态提示延迟生效，请再次触发对白检查。
 
+### 复用另一项目的整句
+
+1. 在来源项目点 **确认译文**。在目标项目选中原文相同的一处，等当前查询结束，先处理任何未保存草稿。
+2. 选择 **记忆 → 核对其他项目的同句记忆 → 查看**。核对语向、版本、人物和事件位置。没有合适的译文时保留原文。可从支持的 TL、RPA、同键 JSON 或 CSV 提取同句，待审候选仍需核实。
+3. 选择 **仅供当前条目参考**，填写核对依据，点 **预览 → 确认应用 → 返回原条目并重查本地资产**。此时译文框保持原状。点选参考填入，再手工保存。保存后到 **历史** 核对来源。
+4. 本位置参考、离线试玩和向模型发送是不同权限。撤销参考不会抹掉已保存的人工修订。游戏实际显示需在对应场景另行确认。
+
 ### 可选的批量翻译
 
-在 **全局设置 → 添加接口** 选择服务协议，按服务商要求填写接口地址、模型和密钥，保存设置。回到项目，核对源语言与目标语言，先选少量未翻译条目试译。检查结果后再扩大范围。远程服务会收到所选文本，费用按服务商规则计算。手动编辑可以跳过服务配置。
+在 **全局设置 → 翻译接口** 中添加接口，选择服务协议，按服务商要求填写接口地址、模型和密钥，保存设置。回到项目，核对源语言与目标语言，先选少量未翻译条目试译。检查结果后再扩大范围。远程服务会收到所选文本，费用按服务商规则计算。手动编辑可以跳过服务配置。
 
 ### 备份和排查
 
 | 遇到的情况 | 操作 |
 | --- | --- |
-| 准备升级或批量修改 | 用项目内的备份功能生成备份，记下保存位置。升级时解压到新目录，保留旧目录和备份。 |
+| 准备升级或批量修改 | 先在资产管理里备份并核对重要项目。安装到新目录，验证后再迁移。 |
+| 再次备份没有增加文件 | 同一用途复用一份已核验压缩件。若提示占用、损坏或来源不符，请保留原件并核对。 |
+| 看到程序与组件不一致 | 核对下载摘要，完整解压到新的空目录。请勿单换主程序或跳过校验。 |
 | 需要恢复 Unity 项目 | 在项目中心选择 **恢复 Unity 项目…**，选择工作台生成的项目备份，按提示校验。恢复后打开项目并抽查一条已保存译文。 |
 | 启动后窗口空白 | 确认完整解压，检查 WebView2 Runtime 是否可用，再直接运行上面的 EXE。 |
 | 提取结果为空 | 复核游戏根目录、引擎类型和提取日志。Unity 游戏也可能在运行时生成文字。 |
-| 保存后游戏仍显示旧文本 | 检查是否启动了正确的试玩副本，核对具体来源位置和游戏回执。需要构建的引擎请更新试玩副本后重试。 |
+| 保存后游戏仍显示旧文本 | 检查当前会话、来源位置和游戏回执。若引擎要求重建，请更新独立产物后重试。 |
 
 ## English guide
 
@@ -138,39 +136,58 @@ The main window requires Microsoft Edge WebView2 Runtime. Flash rebuilds also re
 
 For example, translate the MZ line `Gold: \V[1]` as `金币：\V[1]`. Keep the entire `\V[1]` token so the game can display the current amount. If the game reports a deferred update, trigger the dialogue again.
 
+### Reuse an exact match from another project
+
+Confirm the source translation. In the target project, select the same original, resolve any draft and let the current lookup finish. In **Memory**, check other projects for the same line. Inspect the language pair, version, speaker and event. Allow reference for this entry only, enter the reason, preview and confirm. Return to the original entry. Click the reference, then save manually and check its history. A reference grant does not authorize automatic display or sending content to a model.
+
 ### Optional batch translation
 
-Open **Settings → Add service**. Choose the protocol and enter the endpoint, model and key required by your provider. Save settings. In the project, verify the language pair and try a few untranslated entries before processing a larger batch. Remote services receive the selected text and may charge for usage. Manual editing works without a provider.
+Open **Translation APIs → Add service**. Choose the protocol and enter the endpoint, model and key required by your provider. Save settings. In the project, verify the language pair and try a few untranslated entries before processing a larger batch. Remote services receive the selected text and may charge for usage. Manual editing works without a provider.
 
 ### Backups and troubleshooting
 
 | Situation | What to do |
 | --- | --- |
-| Updating or making bulk edits | Use the project backup action and note the output location. Extract updates to a fresh folder and keep your previous installation and backup. |
+| Updating or making bulk edits | Back up important projects and verify recovery before migrating. Extract the entire update into a fresh folder. |
+| No second backup file | An unchanged project reuses its verified archive. Keep the original if verification reports a conflict. |
+| Component mismatch | Verify the download and extract the full package to an empty path. Avoid mixing files from different builds. |
 | Restoring a Unity project | Under **Projects**, choose **Restore Unity project…** and select a workbench project backup. Follow the verification prompts, reopen the project and check a saved line. |
 | Blank window | Check that all files were extracted and WebView2 Runtime is available. Try the EXE directly. |
 | No entries after extraction | Check the game root, detected engine and extraction log. Some Unity text is generated at runtime. |
-| Old text during playtesting | Check the playtest copy, source location and game response. For engines that require a build, update the playtest copy and try again. |
+| Old text during playtesting | Check the session, source location and game response. Rebuild the separate output if required. |
 
-## 文件校验 · File verification
+<a id="verify"></a>
 
-在下载目录打开 PowerShell，按实际文件选择命令并与发布页的校验文件比对。<br>
-Open PowerShell in the download folder, run the command below and compare the hash with the release’s `.sha256` file.
+## 文件校验 · Verify your download
+
+在下载目录按实际文件选择一条命令。主程序校验在解压后的 `LW044Beta` 目录运行。  
+Run the matching command in the download folder. Check the installed executable from inside `LW044Beta`.
 
 ```powershell
 Get-FileHash -Algorithm SHA256 .\Localization-Workbench-0.4.4-win64.exe
 Get-FileHash -Algorithm SHA256 .\Localization-Workbench-0.4.4-win64.zip
+Get-FileHash -Algorithm SHA256 .\前端\bin\汉化工作台.exe
 ```
 
-**0.4.4 EXE SHA-256**　`37fd02ea38653c2bf4b002bdf0ec5dfe4c63436c4e4c6173d28a80a49ff069f7`<br>
-**0.4.4 ZIP SHA-256**　`498bcea4dfa435496abf9d7a78adab2b3e1effd7e9f4a28eb79201fdde025e91`
+| 2026-12-30 | SHA-256 |
+| --- | --- |
+| EXE | `5ac8834d6641a2091e5521ddbb72a01c7773fa0bf2d68c1e7412d711139b6929` |
+| ZIP | `45bcabfcde6b4f8a608a7c069e478ecdcf52db08102171ab65194a041e909876` |
+| 主程序 / Installed app | `6576adc25ecac3cf5ea57903e510b1fee069c44b39329cdbfdb36667c4caf7a1` |
 
-部分引擎日志和诊断信息保留原文。第三方许可见包内 `ThirdPartyNotices`、`字体` 和 `工具`。  
-Some engine logs and diagnostics retain their original language. Third-party notices are included under `ThirdPartyNotices`, `字体` and `工具`.
+[历次校验对照及更新日志 / Original and replacement checksums](CHANGELOG.md) · [第三方组件 / Third-party materials](THIRD_PARTY.md)
 
-<details>
-<summary>历史版本 · Previous releases</summary>
+<a id="versions"></a>
 
-[0.4.3](https://github.com/1666059026/Localization-Workbench/releases/tag/v0.4.3) · [0.4.0-dev.1](https://github.com/1666059026/Localization-Workbench/releases/tag/v0.4.0-dev.1) · [0.4.0 Beta 2](https://github.com/1666059026/Localization-Workbench/releases/tag/v0.4.0-beta.2) · [0.3.0.1](https://github.com/1666059026/Localization-Workbench/releases/tag/v0.3.0.1-beta) · [全部历史版本 · All releases](https://github.com/1666059026/Localization-Workbench/releases)
+## 历史版本 · Release history
 
-</details>
+| 标签 / Tag | 首发日期 / First published (UTC+8) | 状态 / Status |
+| --- | --- | --- |
+| [v0.4.4](https://github.com/1666059026/Localization-Workbench/releases/tag/v0.4.4) | 2026-12-29 | 2026-12-30 原位修订 · Revised in place |
+| [v0.4.3](https://github.com/1666059026/Localization-Workbench/releases/tag/v0.4.3) | 2026-12-27 | 历史预发布 · Archived pre-release |
+| [v0.4.0-dev.1](https://github.com/1666059026/Localization-Workbench/releases/tag/v0.4.0-dev.1) | 2026-12-21 | 历史预发布 · Archived pre-release |
+| [v0.4.0-beta.2](https://github.com/1666059026/Localization-Workbench/releases/tag/v0.4.0-beta.2) | 2026-12-19 | 历史预发布 · Archived pre-release |
+| [v0.4.0-beta](https://github.com/1666059026/Localization-Workbench/releases/tag/v0.4.0-beta) | 2026-12-19 | 历史预发布 · Archived pre-release |
+| [v0.3.0.1-beta](https://github.com/1666059026/Localization-Workbench/releases/tag/v0.3.0.1-beta) | 2026-12-15 | 历史预发布 · Archived pre-release |
+
+[全部发布 / All releases](https://github.com/1666059026/Localization-Workbench/releases) · [当前版本说明 / Current release](https://github.com/1666059026/Localization-Workbench/releases/tag/v0.4.4)

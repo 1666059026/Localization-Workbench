@@ -46,3 +46,9 @@ The Windows package retains the existing third-party notices, including the Stea
 本版沿用上版的第三方组件声明。Windows 包保留 Ren’Py SDK 8.3.2、8.3.4、8.5.3 的 Windows 及共用文件，移除了相应的 Linux 和 macOS 专用运行文件。详见包内 `ThirdPartyNotices` 和各组件目录。
 
 The Windows build retains the three Ren’Py SDK versions and their shared files. Linux and macOS runtime files were omitted. See the existing source references above and the notices included with the components.
+
+## 0.4.4 · 2026-12-30
+
+修订包沿用上述上游来源，`ThirdPartyNotices` 中有 109 个文件。Ren’Py 8.3.2、8.3.4、8.5.3 的运行组件及各自许可文件均在包内。压缩包根目录的 `FILES.sha256` 覆盖发行清单及随附的声明文件。演示使用原创的 MV 格式测试数据，项目、游戏资源和录制工具均不随包分发。
+
+The revision keeps the existing upstream references and 109 files under `ThirdPartyNotices`. The three Windows Ren’Py runtimes retain their corresponding notices. Use `FILES.sha256` to verify the distributed files. The videos use original MV-format sample data. The download omits the demonstration projects, games and recording tools.

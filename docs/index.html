@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>汉化工作台 0.4.4 测试版 · Localization Workbench 0.4.4 Beta</title>
-  <meta name="description" content="汉化工作台 0.4.4 测试版下载、更新说明与已知问题。Localization Workbench 0.4.4 Beta for Windows x64.">
+  <title>汉化工作台 · 0.4.4 修订下载与演示 | Localization Workbench</title>
+  <meta name="description" content="汉化工作台 0.4.4 测试版修订下载、视频教程、更新说明与已知问题。Localization Workbench 0.4.4 Beta for Windows x64.">
   <style>
     * { box-sizing: border-box }
     body { margin: 0; background: #f7f7f2; color: #132e46; font: 16px/1.7 Inter, "Segoe UI", "Microsoft YaHei", sans-serif }
@@ -15,9 +15,9 @@
     a { color: #164f78; text-underline-offset: 4px }
     a:hover { text-decoration: underline }
     button { cursor: pointer; color: inherit; border: 1px solid #aac0ce; border-radius: 6px; background: transparent; padding: 6px 14px; font: inherit }
-    header { background: #142e46; color: #fcfaf4; display: grid; grid-template-columns: 1fr 1fr; align-items: center; overflow: hidden; border-radius: 16px }
-    header div { padding: clamp(24px, 4vw, 52px) }
-    h1 { font-size: clamp(32px,4vw,50px); line-height: 1.18; margin: 0 0 18px; letter-spacing: -.02em }
+    header { background: #142e46; color: #fcfaf4; display: grid; grid-template-columns: 1fr 1fr; align-items: stretch; overflow: hidden; border-radius: 16px }
+    header > div { padding: clamp(24px, 4vw, 52px) }
+    h1 { font-size: clamp(32px,4vw,47px); line-height: 1.18; margin: 0 0 18px; letter-spacing: -.02em }
     header p { color: #dae9f8; margin: 0 }
     img { width: 100%; height: 100%; object-fit: cover; image-rendering: pixelated }
     section { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; padding: 40px 0 }
@@ -34,47 +34,130 @@
       nav, footer { gap: 9px; font-size: 14px }
       section { gap: 30px; padding: 24px 0 }
     }
-    .beta { margin:0 0 24px; padding:22px 24px; border:1px solid #aac0ce; border-radius:14px; background:#fff }
-    .beta p { margin:8px 0 12px }
-    .beta a { display:inline-block; margin-right:16px; margin-top:6px }
+    :root { color-scheme: light }
+    html { scroll-padding-top: 24px }
+    .brand { font-size: 19px; font-weight: 750 }
+    .brand span { margin-left: 6px; color: #4b6474; font-weight: 450; font-size: 15px }
+    .navlinks,.downloads { display:flex; gap:18px; align-items:center; flex-wrap:wrap }
+    .navlinks { font-size:14px }
+    .downloads { margin:24px 0 14px; gap:12px }
+    header .cta { padding:10px 19px; text-decoration:none; font-weight:650 }
+    header .cta:hover { text-decoration:underline }
+    .primary { background:#ffdf94; color:#17324b }
+    .outline { border:1px solid #96bace; background:transparent; padding:9px 18px!important }
+    .eyebrow { display:block; font:700 13px/1.4 "Segoe UI",sans-serif; letter-spacing:.09em; color:#23675f; margin-bottom:12px }
+    header .eyebrow { color:#9fe5dc }
+    header .detail { font-size:13px; line-height:1.6 }
+    header img { object-position:63% 50%; min-height:100% }
+    .beta { margin:20px 0 44px; padding:24px 30px; border:1px solid #ccd9e2; border-left:5px solid #de9a4d; border-radius:10px; background:#fff }
+    .beta h2 { font-size:21px }
+    .beta p,.lead p { color:#385269; margin:7px 0 }
+    .beta .links,.lead .links { margin:14px 0 0 }
+    code { background:#eff4f7; padding:2px 4px; color:#163e62; font-size:.96em; overflow-wrap:anywhere }
+    .lead { padding-top:6px }
+    .movies { gap:28px; padding:18px 0 42px }
+    article { min-width:0 }
+    video { width:100%; aspect-ratio:3/2; object-fit:contain; background:#0b1d37; border-radius:10px }
+    h3 { font-size:19px; line-height:1.35; margin:18px 0 0 }
+    .movies p { margin:8px 0 10px }
+    .movies a { font-size:15px; margin-top:auto; font-weight:600 }
+    #history { border-block:1px solid #ccd6d9; padding:28px 0 }
+    #support h2 { font-size:20px }
+    @media(max-width:740px){
+      nav { align-items:flex-start; gap:15px }
+      .brand span { margin:0; display:block }
+      .navlinks { width:100%; justify-content:space-between; gap:7px }
+      header img { width:100%; min-height:0; aspect-ratio:2.8/1; object-position:50% 40% }
+      .beta { padding:18px; margin-bottom:28px }
+      .links { gap:8px 16px }
+      header .cta { font-size:15px; padding:9px 12px }
+      .outline { padding:8px 11px!important }
+      h2 { font-size:22px }
+    }
   </style>
 </head>
 <body>
-  <nav>
-    <a href="https://github.com/1666059026/Localization-Workbench">汉化工作台 · Localization Workbench</a>
-    <button id="language" type="button">English</button>
+  <nav aria-label="Localization Workbench">
+    <a class="brand" href="https://github.com/1666059026/Localization-Workbench">汉化工作台 <span>Localization Workbench</span></a>
+    <div class="navlinks">
+      <a href="#demos"><span lang="zh-CN">演示</span><span lang="en">Videos</span></a>
+      <a href="#history"><span lang="zh-CN">版本记录</span><span lang="en">History</span></a>
+      <a href="#support"><span lang="zh-CN">支持</span><span lang="en">Support</span></a>
+      <button id="language" type="button">English</button>
+    </div>
   </nav>
   <main>
-    <aside class="beta" id="release">
-      <div lang="zh-CN">
-        <h2>0.4.4 测试版 · Windows x64</h2>
-        <p>可以从双语表中查找当前句，按位置试用和撤销旧译文。修复了部分 MV 连续改稿后无法定位、修改器重复启动，以及多次导入时混入旧版数据的问题。</p>
-        <a class="cta" href="https://github.com/1666059026/Localization-Workbench/releases/download/v0.4.4/Localization-Workbench-0.4.4-win64.exe">下载 EXE</a>
-        <a href="https://github.com/1666059026/Localization-Workbench/releases/download/v0.4.4/Localization-Workbench-0.4.4-win64.zip">便携 ZIP</a>
-        <a href="https://github.com/1666059026/Localization-Workbench/releases/tag/v0.4.4">0.4.4 更新说明与已知问题</a>
-        <a href="https://github.com/1666059026/Localization-Workbench/releases/download/v0.4.4/Localization-Workbench-0.4.4-win64.sha256">SHA-256 校验文件</a>
-        <p>请保留旧版和项目备份，解压到新目录。首次启动需要 WebView2。</p>
-      </div>
-      <div lang="en">
-        <h2>0.4.4 Beta · Windows x64</h2>
-        <p>Find matching lines in bilingual files and manage translation permissions per location. This update fixes lost MV edit locations, repeated modifier startup and mixed source versions during import.</p>
-        <a class="cta" href="https://github.com/1666059026/Localization-Workbench/releases/download/v0.4.4/Localization-Workbench-0.4.4-win64.exe">Download EXE</a>
-        <a href="https://github.com/1666059026/Localization-Workbench/releases/download/v0.4.4/Localization-Workbench-0.4.4-win64.zip">Portable ZIP</a>
-        <a href="https://github.com/1666059026/Localization-Workbench/releases/tag/v0.4.4">0.4.4 release notes and known issues</a>
-        <a href="https://github.com/1666059026/Localization-Workbench/releases/download/v0.4.4/Localization-Workbench-0.4.4-win64.sha256">SHA-256 checksums</a>
-        <p>Keep your old installation and project backups. Extract to a new folder. WebView2 is required.</p>
-      </div>
-    </aside>
-    <header>
+    <header id="release">
       <div>
-        <h1 lang="zh-CN">支持汉化工作台</h1>
-        <h1 lang="en">Support Localization Workbench</h1>
-        <p lang="zh-CN">遇到了难翻的文本、特殊的资源格式，或是想省下一段重复操作？把你的使用场景告诉我们。</p>
-        <p lang="en">A tricky line of dialogue, an unusual file format or a repetitive task? Tell us where you need a hand.</p>
+        <span class="eyebrow">WINDOWS x64　 /　 0.4.4 BETA</span>
+        <h1 lang="zh-CN">汉化工作台</h1>
+        <h1 lang="en">Localization Workbench</h1>
+        <p lang="zh-CN">找回译过的那一句，核对语境，保留译者的选择与出处。</p>
+        <p lang="en">Find a line you translated before. Check its context and keep the translator’s choices and sources.</p>
+        <div class="downloads">
+          <a class="cta primary" href="https://github.com/1666059026/Localization-Workbench/releases/download/v0.4.4/Localization-Workbench-0.4.4-win64.exe"><span lang="zh-CN">下载 EXE ↓</span><span lang="en">Download EXE ↓</span></a>
+          <a class="cta outline" href="https://github.com/1666059026/Localization-Workbench/releases/download/v0.4.4/Localization-Workbench-0.4.4-win64.zip"><span lang="zh-CN">便携 ZIP ↓</span><span lang="en">Portable ZIP ↓</span></a>
+        </div>
+        <p class="detail" lang="zh-CN">2026-12-30 修订 · 任选一种 · 需要 WebView2</p>
+        <p class="detail" lang="en">Revised Dec 30, 2026 · Choose one · Requires WebView2</p>
       </div>
       <img src="harbor.png" width="584" height="340" alt="">
     </header>
-    <section>
+    <aside class="beta" id="verify">
+      <div lang="zh-CN">
+        <h2>已经装过 0.4.4？先核对主程序</h2>
+        <p>12 月 29 日原包缺少这次备份与清理修正。文件名和版本号未变。解压后的主程序摘要若以 <code>e485c3c6a698</code> 开头，请重新下载。修订包主程序以 <code>6576adc25eca</code> 开头。</p>
+        <p>先核实重要项目的恢复材料，再完整解压到新的可写短目录。请勿仅替换主程序。安装器未签名。下载与安装后校验请使用各自的完整 SHA-256。</p>
+      </div>
+      <div lang="en">
+        <h2>Already using 0.4.4? Check your installation</h2>
+        <p>The December 29 files lack the revised backup and cleanup checks. If your installed application hash starts with <code>e485c3c6a698</code>, download the complete package again. The corrected application hash starts with <code>6576adc25eca</code>.</p>
+        <p>Verify your recovery data and extract into a new writable folder. Keep all components together. The installer is unsigned. Use the full checksums for verification.</p>
+      </div>
+      <div class="links">
+        <a href="https://github.com/1666059026/Localization-Workbench/releases/download/v0.4.4/Localization-Workbench-0.4.4-win64.sha256">SHA-256</a>
+        <a href="https://github.com/1666059026/Localization-Workbench#verify"><span lang="zh-CN">校验命令</span><span lang="en">Verification steps</span></a>
+        <a href="https://github.com/1666059026/Localization-Workbench/releases/tag/v0.4.4"><span lang="zh-CN">发行说明</span><span lang="en">Release notes</span></a>
+        <a href="https://github.com/1666059026/Localization-Workbench/releases/download/v0.4.4/Localization-Workbench-0.4.4-win64.json"><span lang="zh-CN">版本清单</span><span lang="en">Manifest</span></a>
+      </div>
+    </aside>
+    <div id="demos" class="lead">
+      <span class="eyebrow">WORKBENCH　/　0.4.4</span>
+      <h2 lang="zh-CN">从一处改稿到下一次复用</h2>
+      <h2 lang="en">One line, two projects</h2>
+      <p lang="zh-CN">两段无声教程取自本次修订包。使用自编 MV 格式示例，分步展示编辑器操作。游戏内显示仍需在目标场景确认。</p>
+      <p lang="en">Two silent, captioned walkthroughs from the revised build. Original MV-format samples demonstrate the editor. Verify in-game results separately.</p>
+    </div>
+    <section class="movies">
+      <article>
+        <video controls playsinline preload="none" poster="home.png" aria-label="Edit and back up a translation / 修改与备份" src="edit-and-backup.mp4"></video>
+        <h3 lang="zh-CN">01　确认译文与项目备份</h3>
+        <h3 lang="en">01　Confirm and back up</h3>
+        <p lang="zh-CN">确认“涨潮了。”后重新打开项目。查看历史，再对未变动的内容备份两次，核对是否只保留一份。</p>
+        <p lang="en">Confirm an edit and reopen the project. Check History and run the same backup twice to verify archive reuse.</p>
+        <a href="edit-and-backup.mp4"><span lang="zh-CN">单独播放</span><span lang="en">Open video</span> · 00:44</a>
+      </article>
+      <article>
+        <video controls playsinline preload="none" poster="memory.png" aria-label="Reuse one confirmed line / 按位置复用" src="memory.mp4"></video>
+        <h3 lang="zh-CN">02　按位置复用另一项目的译文</h3>
+        <h3 lang="en">02　Use a match in another project</h3>
+        <p lang="zh-CN">查看同句来源，为一个位置允许参考。手动采用并保存，重启后检查来源和修订记录。</p>
+        <p lang="en">Review the source of an exact match. Grant access for one location, insert it manually and verify attribution after restart.</p>
+        <a href="memory.mp4"><span lang="zh-CN">单独播放</span><span lang="en">Open video</span> · 00:43</a>
+      </article>
+    </section>
+    <div id="history" class="lead">
+      <h2 lang="zh-CN">版本记录与范围</h2>
+      <h2 lang="en">Release history and scope</h2>
+      <p lang="zh-CN">12 月 30 日在原发布页替换附件。与首包相比，95 个同路径文件已更新，移除 43 项旧文件。实测覆盖双端启动、两个编辑样例和三套 Ren’Py SDK 文件检查。其他引擎的历史样例见更新日志。</p>
+      <p lang="en">The December 30 update changed 95 files and retired 43. Checks covered both modes, two editing fixtures and the three Ren’Py SDK installations. The changelog separates earlier engine tests.</p>
+      <div class="links">
+        <a href="https://github.com/1666059026/Localization-Workbench/blob/main/CHANGELOG.md"><span lang="zh-CN">新旧校验与更新日志</span><span lang="en">Checksums and changelog</span></a>
+        <a href="https://github.com/1666059026/Localization-Workbench/blob/main/THIRD_PARTY.md"><span lang="zh-CN">第三方说明</span><span lang="en">Third-party notices</span></a>
+        <a href="https://github.com/1666059026/Localization-Workbench/releases"><span lang="zh-CN">全部历史版本</span><span lang="en">All releases</span></a>
+      </div>
+    </div>
+    <section id="support">
       <article>
         <h2 lang="zh-CN">赞助与支持</h2><h2 lang="en">Sponsorship</h2>
         <p lang="zh-CN">汉化工作台可免费下载。如果它帮你省下了校对或测试的时间，欢迎通过 Ko-fi 自愿赞助，支持日常维护和更多游戏引擎的适配。</p>
@@ -99,17 +182,25 @@
     <a href="https://github.com/1666059026/Localization-Workbench#english-guide">English guide</a>
   </footer>
   <script>
-    const languageButton = document.getElementById("language");
+    const button = document.getElementById("language")
+    const params = new URLSearchParams(location.search)
     function setLanguage(english) {
-      document.documentElement.lang = english ? "en" : "zh-CN";
-      languageButton.textContent = english ? "简体中文" : "English";
+      document.documentElement.lang = english ? 'en' : 'zh-CN'
+      button.textContent = english ? '简体中文' : 'English'
     }
-    setLanguage(location.hash === "#en" || (!location.hash && !navigator.language.startsWith("zh")));
-    languageButton.onclick = () => {
-      const english = document.documentElement.lang !== "en";
-      setLanguage(english);
-      history.replaceState(null, "", english ? "#en" : "#zh");
-    };
+    const manual = params.get('lang') || location.hash.slice(1)
+    setLanguage(manual === 'en' || (manual !== 'zh' && !navigator.language.startsWith('zh')))
+    button.onclick = () => {
+      const english = document.documentElement.lang !== 'en'
+      setLanguage(english)
+      const next = new URL(location.href)
+      next.searchParams.set('lang',english ? 'en' : 'zh')
+      if (/^#(en|zh)$/.test(next.hash)) next.hash = ''
+      history.replaceState(null,'',next)
+    }
+    document.querySelectorAll('video').forEach(v => v.addEventListener('play', () => {
+      for (const other of document.querySelectorAll('video')) if (v !== other) other.pause()
+    }))
   </script>
 </body>
 </html>

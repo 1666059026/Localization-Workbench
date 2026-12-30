@@ -10,7 +10,8 @@ title: "[Request] "
 
 **环境 / Environment**
 
-工作台版本、游戏引擎及资源格式。 Workbench version, engine and resource format.
+工作台版本、下载日期、玩家或专业模式、游戏引擎及资源格式。
+Workbench version, download date, mode, engine and resource format.
 
 **当前步骤与困难 / Current steps and limitations**
 

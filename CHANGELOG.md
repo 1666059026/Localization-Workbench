@@ -1,8 +1,94 @@
-# 汉化工作台 0.4.4 测试版 · Localization Workbench 0.4.4 Beta
+# 汉化工作台 0.4.4 测试版修订 · Localization Workbench 0.4.4 Beta
 
-**当前版本 · Current beta**　Windows x64 · GitHub 预发布 · 2026-12-29 (UTC+8)
+**Windows x64 · 2026-12-30 (UTC+8) · [v0.4.4 原发布页](https://github.com/1666059026/Localization-Workbench/releases/tag/v0.4.4)**
 
-[**0.4.4 更新说明 · Release notes**](https://github.com/1666059026/Localization-Workbench/releases/tag/v0.4.4) · [下载 EXE](https://github.com/1666059026/Localization-Workbench/releases/download/v0.4.4/Localization-Workbench-0.4.4-win64.exe) · [便携 ZIP](https://github.com/1666059026/Localization-Workbench/releases/download/v0.4.4/Localization-Workbench-0.4.4-win64.zip) · [SHA-256](https://github.com/1666059026/Localization-Workbench/releases/download/v0.4.4/Localization-Workbench-0.4.4-win64.sha256)
+[下载 EXE](https://github.com/1666059026/Localization-Workbench/releases/download/v0.4.4/Localization-Workbench-0.4.4-win64.exe) · [便携 ZIP](https://github.com/1666059026/Localization-Workbench/releases/download/v0.4.4/Localization-Workbench-0.4.4-win64.zip) · [SHA-256](https://github.com/1666059026/Localization-Workbench/releases/download/v0.4.4/Localization-Workbench-0.4.4-win64.sha256) · [版本清单 / Manifest](https://github.com/1666059026/Localization-Workbench/releases/download/v0.4.4/Localization-Workbench-0.4.4-win64.json) · [第三方材料 / Notices](https://github.com/1666059026/Localization-Workbench/releases/download/v0.4.4/Localization-Workbench-0.4.4-THIRD_PARTY.md)
+
+> **12 月 29 日下载过 0.4.4 的用户请重新下载。** 版本号、标签与文件名沿用原值。原包缺少这次备份去重、清理保护及启动校验的修正。请用下方完整 SHA-256 辨认，GitHub 的首发时间和程序标题不能区分两次构建。
+>
+> **Already downloaded the original 0.4.4? Download it again.** The tag, filenames and version number are unchanged. Use the hashes below to identify the corrected build.
+
+## 这次修正了什么
+
+- **重复备份。** 旧流程压缩完才比较内容。现在按项目和用途复用已核验的压缩件。内容没变时跳过重新压缩，内容变化后校验新包再替换。遇到损坏、占用或归属不明的备份，保留原件并提示处理。
+- **误收程序和旧包。** 旧目录扫描会放过不超过 20 MiB 的 EXE，指定文件和内存写入也有不同的过滤规则。现在统一排除程序、运行目录和旧包，核对改名的内容，保留可验证的必要恢复材料。
+- **清理保护。** 清理前再次核实保留件、依赖和作业归属。保留件发生变化时停止。运行环境和用户数据不按体积直接归入缓存。
+- **启动与交付。** 从同一份现用主程序、共享组件及核过摘要的公共依赖组装。启动前检查组件和共享文件。不要只替换主程序或把两次下载混装。与原包相比，95 个同路径文件的内容有变，移除 43 个旧界面、重复入口及过时文件。
+
+## 如何复核
+
+[演示一 · 改稿与备份 / Edit & back up](https://1666059026.github.io/Localization-Workbench/edit-and-backup.mp4) · [演示二 · 跨项目参考 / Reuse a translation](https://1666059026.github.io/Localization-Workbench/memory.mp4)
+
+1. 在专业模式里确认一句译文，重启后检查原位置及「历史」。进入「资产管理 → 备份项目」，内容不变再备份。测试中只保留一份项目 ZIP，摘要、修改时间和文件标识均未变。
+2. 在另一个项目选中相同的原文，等待当前查询完成。进入「记忆 → 核对其他项目的同句记忆」，选「查看」，核对位置和语境。选择「仅供当前条目参考」，填写依据并预览，确认后返回原条目。
+3. 参考会出现在旁栏。点选参考填入译文框，人工确认适用后保存。重启检查来源和「人工采用」标记。示例仅授权该位置参考，不包含自动显示或发送到外部服务的权限。
+
+**本次实测。** 在 Windows 本机用实际自解压 EXE 安装到新目录，逐项对照 ZIP 的 11,758 个清单文件，核对 83 个宿主组件和 116 个共享组件。重复安装拒绝覆盖。玩家与专业模式切换通过。Ren’Py 8.3.2、8.3.4、8.5.3 的必要文件检查通过。
+
+两段视频取自本次安装包的工作台界面，使用两个自编 RPG Maker MV 格式样例。1 条已确认整句被另一项目查到，经位置授权、手工采用后重启仍能读回。样例不随包分发。这里验证到编辑器，未重测真实游戏画面、其他引擎的运行时表现或整库命中率。
+
+**已知限制。** 条目检索尚未结束时立即点跨项目核对，可能收到等待提示。请等查询完成，并保存或撤销草稿后再试。自定义窗口、图片文字和部分脚本可能无法定位或需要重新构建。新包提供空白资产库，不附带游戏、个人项目、译文或翻译服务密钥。
+
+**安装与回退。** 程序未签名，需要 Windows x64 和 WebView2。先核对重要项目的恢复材料。任选一个安装附件，解压到新的可写短目录，运行 `LW044Beta\启动.cmd`。核对已有项目与修订后再切换。遇到问题时退出新程序并返回原安装目录。请不要覆盖项目或存档。
+
+## English
+
+The original December 29 download lacked the revised backup and cleanup checks. Unchanged inputs now reuse a verified archive. Changed inputs replace it only after validation. Program files and prior packages are excluded consistently. Cleanup rechecks dependencies and the retained copy before removal. Startup checks the host and shared files together. The revision changed 95 files at matching paths and removed 43 obsolete files.
+
+We extracted the published EXE into an empty Windows folder and checked all 11,758 listed files against the ZIP. The host has 83 components and uses 116 shared files. A second installation refused to overwrite the first. Both modes opened, and the file checks for all three bundled Ren’Py SDKs passed.
+
+The silent walkthroughs use two original MV-format fixtures. An exact match from another project became available as a reference after a position-specific review. We inserted it manually, saved it and reopened the project to check attribution. A repeated backup kept the same file, checksum and timestamp. These results cover the editor. This revision has no new in-game display or library-wide coverage figures.
+
+Wait for the current lookup to finish and resolve any draft before checking another project. Some custom interfaces and image text need separate handling. This unsigned beta requires WebView2. Verify your recovery data, extract either file into a new writable folder and use `LW044Beta\启动.cmd`. Keep the old installation separate until you have checked your data.
+
+## 新旧文件校验 / SHA-256 comparison
+
+| 文件 / File | 12 月 29 日原包 · 已撤下 / Superseded | 12 月 30 日修订包 / Current |
+| --- | --- | --- |
+| Windows EXE | `37fd02ea38653c2bf4b002bdf0ec5dfe4c63436c4e4c6173d28a80a49ff069f7` | `5ac8834d6641a2091e5521ddbb72a01c7773fa0bf2d68c1e7412d711139b6929` |
+| Windows ZIP | `498bcea4dfa435496abf9d7a78adab2b3e1effd7e9f4a28eb79201fdde025e91` | `45bcabfcde6b4f8a608a7c069e478ecdcf52db08102171ab65194a041e909876` |
+| 安装后主程序 / Installed app | `e485c3c6a6985337af3c968ed13833c83253ff8fd24941457a2eee5661afce50` | `6576adc25ecac3cf5ea57903e510b1fee069c44b39329cdbfdb36667c4caf7a1` |
+| FILES.sha256 | `789812b171be447eff201987a171f7ce53ae9332756f8d9ca340c967018b85ab` | `19ce4cb08889042dddf5db0d2171e041893092f18dbfe9d1d3e029adf4656e90` |
+
+仅校验下载文件时请以 [win64.sha256](https://github.com/1666059026/Localization-Workbench/releases/download/v0.4.4/Localization-Workbench-0.4.4-win64.sha256) 为准。解压后可在 `发布信息.json` 核对 `hostSha256` 与 `componentManifestSha256`。  
+Use the current checksums for downloads. After extraction, check the host and component manifest against `发布信息.json`.
+
+<details>
+<summary>六个发行附件的完整校验对照 · All six asset hashes</summary>
+
+文件名前缀 / Prefix · `Localization-Workbench-0.4.4-`
+
+| 文件 / File | 2026-12-29 | 2026-12-30 |
+| --- | --- | --- |
+| `CHANGELOG.md` | `582942cee786c4fc46d72bdd13be16623ae8c9468f4257f6bed5e6f9a4e87be2` | `090fcef14b898e2d5c6a94473121392691b7c8b4868646aee0851451f4d2c4ad` |
+| `THIRD_PARTY.md` | `08bfa46415cbe4205aaee9d4a01b26b2dd00dd3fb30f0780b8af8d246f9ac4ba` | `ecfd59afd435f9537f3f045e036dd4420b2e76b672c0b4e7c70e1dbc7dfbc7d6` |
+| `win64.json` | `39c06a41ba33a6977c3015f9cf93484059ad0bd3fdf4b3f0fefe88f22d72f4f0` | `9515aa077061ec3bddf29149da42ceace3817e6634193d419a56d3bf977e5fab` |
+| `win64.zip` | `498bcea4dfa435496abf9d7a78adab2b3e1effd7e9f4a28eb79201fdde025e91` | `45bcabfcde6b4f8a608a7c069e478ecdcf52db08102171ab65194a041e909876` |
+| `win64.exe` | `37fd02ea38653c2bf4b002bdf0ec5dfe4c63436c4e4c6173d28a80a49ff069f7` | `5ac8834d6641a2091e5521ddbb72a01c7773fa0bf2d68c1e7412d711139b6929` |
+| `win64.sha256` | `656a092108ef583a9203b1c085fb9b33f04e384864d1fb7210cdb4e019f8aba4` | `ed2533ef50afb3683eaf83d3514a98027538832e195a669a51cee3f036eb795b` |
+
+</details>
+
+## 历史版本 / Release history
+
+| 标签 / Tag | 首发日期 / First published (UTC+8) | 状态 / Status |
+| --- | --- | --- |
+| [v0.4.4](https://github.com/1666059026/Localization-Workbench/releases/tag/v0.4.4) | 2026-12-29 | 2026-12-30 原位修订 · Revised in place |
+| [v0.4.3](https://github.com/1666059026/Localization-Workbench/releases/tag/v0.4.3) | 2026-12-27 | 历史预发布 · Archived pre-release |
+| [v0.4.0-dev.1](https://github.com/1666059026/Localization-Workbench/releases/tag/v0.4.0-dev.1) | 2026-12-21 | 历史预发布 · Archived pre-release |
+| [v0.4.0-beta.2](https://github.com/1666059026/Localization-Workbench/releases/tag/v0.4.0-beta.2) | 2026-12-19 | 历史预发布 · Archived pre-release |
+| [v0.4.0-beta](https://github.com/1666059026/Localization-Workbench/releases/tag/v0.4.0-beta) | 2026-12-19 | 历史预发布 · Archived pre-release |
+| [v0.3.0.1-beta](https://github.com/1666059026/Localization-Workbench/releases/tag/v0.3.0.1-beta) | 2026-12-15 | 历史预发布 · Archived pre-release |
+
+以下记录描述各次发布时的测试和限制。当前下载与原记录时间不同，旧标签对应的页面文档保存在 Git 历史中。[首版 0.4.4 的页面记录](https://github.com/1666059026/Localization-Workbench/tree/7c524fafa30fb0148bb08934000067096a3c33f8)。  
+Earlier results are dated observations. The v0.4.4 tag retains its original commit. Download links on the live release now point to the corrected build.
+
+---
+
+# 0.4.4 首发记录 · Original release · 2026-12-29
+
+**历史记录，原附件已替换。以下实机样本来自当时的测试。**  
+**Historical notes. The files were replaced on December 30. The in-game samples below refer to the earlier tests.**
 
 本次更新让你能从已有双语资料中找出当前对白，按位置试用并单独撤销译文。修复了 MV 连续改稿丢失位置、修改器重复启动及分批导入混入旧译文的问题。
 
@@ -26,7 +112,7 @@ Find a line in bilingual files, try it at a specific location and revoke that pe
 
 - 在隔离的 RPG Maker MV 和 Ren’Py 样本中，定点回放验证了 4 个已授权位置的自动显示，涉及 3 条不同原文。另有 1 条从 Ren’Py 双语资源取出、经编辑器手动采用的对白，在 MV 重启后显示。撤销试玩许可可恢复未改稿位置的原文，已手工保存的项目修订仍保留。这些数字只描述本次样本。
 - 开发期还验证了 MZ 同页撤回、Unity Mono 部分正文改稿与跨模式联动，以及 Flash 的 Ruffle 重建预览。Flash 部分改动需要重建。自定义界面、图片文字和特定插件仍可能无法定位，首次加载和游戏刷新可能有延迟。
-- 本次在原生 Windows 新目录验证启动、两种模式切换、离线预览及 5 个旧 Unity 项目样本的升级和回退。未覆盖独立全新系统、所有游戏或付费翻译服务。没有附带游戏、用户项目、测试译文、授权或 API 密钥。新安装的记忆库为空。
+- 首发时在原生 Windows 新目录验证启动、两种模式切换、离线预览及 5 个旧 Unity 项目样本的升级和回退。未覆盖独立全新系统、所有游戏或付费翻译服务。没有附带游戏、用户项目、测试译文、授权或 API 密钥。新安装的记忆库为空。
 - 后续 V4 重点仍是扩大可靠语料覆盖、改善启动和显示延迟，并按引擎及版本完善实际游戏验收。
 
 ## 安装
